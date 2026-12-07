@@ -1,0 +1,1118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IEAD Maravilhas · Assembleia de Deus Ministério das Maravilhas</title>
+<meta name="description" content="IEAD Maravilhas — Assembleia de Deus Ministério das Maravilhas, Santo André. Agenda, escalas, devocionais, transmissão ao vivo e ofertas.">
+<meta name="theme-color" content="#07122a">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="IEAD Maravilhas">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: elegante e acolhedor, como o site de uma grande igreja, sem perder o calor de família
+   IDEA: o brasão da igreja: chama acesa, escudo azul e creme, faixa laranja-dourada
+   PICTURE: abertura em tela cheia, noite azul com luzes suaves e o brasão iluminado
+   COLOUR and TYPE: azul do escudo, creme, laranja-dourado da faixa, vermelho da chama; Cinzel + Cormorant itálico + Montserrat
+   LAYOUT: abertura, horários, Palavra, ministérios, eventos, devocionais, escalas, cadastro, história, visite-nos */
+:root{color-scheme:light dark;--bg:light-dark(#faf6f0,#07122a);--card:light-dark(#fff,#0e1c3c);--ink:light-dark(#13254a,#f1ece4);--mute:light-dark(#5e6a80,#a3b2cc);--navy:#16305e;--navy2:#07122a;--gold:light-dark(#c5761a,#f2a740);--goldsoft:light-dark(#fbeedd,#2a2416);--cream:#f7ede3;--flame:#e2452b;--line:light-dark(#ebe2d6,#1e3157);--hair:light-dark(rgba(197,118,26,.22),rgba(242,167,64,.22))}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;-webkit-font-smoothing:antialiased;background:var(--bg);color:var(--ink);font:16px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(56px,8vw,110px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+button{font:inherit;cursor:pointer;color:inherit}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+h2{font:600 clamp(34px,4.4vw,54px)/1.04 'Cormorant Garamond',serif;margin:0;text-wrap:balance;letter-spacing:-.005em}
+h2 em{font-style:italic;color:var(--gold)}
+.kick{display:flex;align-items:center;gap:12px;font:600 13px Cinzel,serif;color:var(--gold);margin:0 0 14px;letter-spacing:.08em}
+.kick::before{content:'';width:34px;height:1px;background:currentColor;opacity:.7}
+.sub{color:var(--mute);margin:12px 0 0;font-size:16.5px;max-width:60ch}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:34px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;border:0;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.gold{background:linear-gradient(135deg,#f6b54d,#e0851f);color:#1a1205;box-shadow:0 10px 24px -12px #e0851f}
+.btn.ghost{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.3)}
+.btn.navy{background:var(--navy);color:#fff}
+.chip{min-height:42px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-weight:600;font-size:14px;display:inline-flex;align-items:center;gap:6px;text-decoration:none}
+.chip[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+footer .flinks{display:flex;flex-wrap:wrap;gap:6px 14px}footer .flinks a{color:inherit;text-decoration:none}footer .flinks a:hover{color:#f2a740}
+/* ornamento */
+.orn{display:flex;align-items:center;justify-content:center;gap:14px;color:var(--gold);padding:6px 0}
+.orn::before,.orn::after{content:'';height:1px;width:min(120px,25vw);background:linear-gradient(90deg,transparent,var(--gold))}
+.orn::after{transform:scaleX(-1)}
+/* menu */
+nav{position:fixed;inset:0 0 auto;z-index:40;transition:background .3s,box-shadow .3s}
+nav.solid{background:rgba(7,18,42,.95);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(242,167,64,.4)}
+nav .in{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px)}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font:700 15px/1.1 Cinzel,serif}
+.brand img{width:44px;height:auto}.bname{font:700 19px/1 Cinzel,serif;letter-spacing:.08em;white-space:nowrap;background:linear-gradient(100deg,#fff,#f8cf86);-webkit-background-clip:text;background-clip:text;color:transparent}
+.links{display:flex;gap:2px;margin-left:auto}
+.links a{color:#e6ebf5;text-decoration:none;font-size:14px;font-weight:600;padding:10px 12px;border-radius:8px}
+.links a.on,.links a:hover{color:#f2a740}
+.links .cta{background:#f2a740;color:#1a1205!important;margin-left:6px}
+.burger{display:none;margin-left:auto;background:none;border:1px solid rgba(255,255,255,.35);border-radius:10px;width:46px;height:46px;color:#fff;font-size:20px}
+@media(max-width:1260px){.burger{display:block}.links{position:fixed;inset:66px 0 auto;flex-direction:column;background:rgba(7,18,42,.98);padding:12px max(5vw,16px) 20px;transform:translateY(-130%);transition:transform .35s;gap:0}.links.open{transform:none}.links a{padding:14px 8px;font-size:16px;border-bottom:1px solid rgba(255,255,255,.08)}.links .cta{margin:10px 0 0;text-align:center;border:0}}
+/* abertura */
+.hero{min-height:min(100vh,900px);display:flex;align-items:center;position:relative;overflow:hidden;color:#fff;background:radial-gradient(60% 70% at 30% 40%,#24467f 0,transparent 70%),radial-gradient(50% 60% at 85% 20%,rgba(226,69,43,.28) 0,transparent 70%),linear-gradient(180deg,#0b1a3b,#07122a);padding-top:110px}
+body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:60;opacity:.035;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.glow{position:absolute;width:620px;height:620px;border-radius:50%;left:var(--gx,30%);top:var(--gy,40%);transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(242,167,64,.16),transparent 60%);pointer-events:none;transition:left .6s ease-out,top .6s ease-out}
+.rays{position:absolute;inset:-20% -10% auto;height:120%;background:conic-gradient(from 190deg at 30% 0%,transparent 0 10deg,rgba(255,220,160,.07) 12deg 16deg,transparent 18deg 26deg,rgba(255,220,160,.05) 28deg 31deg,transparent 33deg 360deg);pointer-events:none}
+.bokeh{position:absolute;inset:0;pointer-events:none}
+.bokeh i{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(255,214,150,.75),rgba(255,214,150,0) 70%);animation:float var(--d) ease-in-out infinite alternate}
+@keyframes rise{from{opacity:0;transform:translateY(16px) scale(.96)}}
+@keyframes float{to{transform:translateY(-28px);opacity:.35}}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(30px,5vw,70px);align-items:center;position:relative;width:100%}
+@media(max-width:900px){.hgrid{grid-template-columns:minmax(0,1fr)}}
+.crest{width:clamp(110px,13vw,150px);animation:rise 1.2s ease-out both;filter:drop-shadow(0 18px 30px rgba(0,0,0,.45)) drop-shadow(0 0 40px rgba(242,167,64,.25));margin-bottom:18px}
+.hero h1{font:600 clamp(48px,7.4vw,96px)/.98 'Cormorant Garamond',serif;margin:0;text-wrap:balance;letter-spacing:-.01em}
+.hero .pre{max-width:100%;font:600 clamp(13px,1.2vw,15px) Cinzel,serif;letter-spacing:.14em;color:#e9d3a8;margin:0 0 18px}
+.rot{display:inline-block;transition:opacity .45s,transform .45s,filter .45s}.rot.out{opacity:0;transform:translateY(12px);filter:blur(6px)}
+.hero h1 em{font-style:italic;background:linear-gradient(100deg,#f8cf86,#f2a740 45%,#e2452b);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lead{font-size:clamp(16px,1.6vw,19px);color:#d3dcec;max-width:50ch;margin:20px 0 30px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.count{background:rgba(255,255,255,.06);border:1px solid rgba(242,167,64,.35);border-radius:24px;padding:clamp(20px,3vw,30px);backdrop-filter:blur(6px)}
+.count .k{font-size:13px;font-weight:700;color:#ff8a6a;margin:0}
+.count .t{font:600 italic 30px/1.15 "Cormorant Garamond",serif;margin:6px 0 2px}
+.count .s{color:#c3cee2;font-size:14px}
+.clock{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:18px 0}
+.clock div{background:rgba(7,18,42,.55);border-radius:14px;text-align:center;padding:12px 4px}
+.clock b{display:block;font:700 clamp(26px,3.6vw,36px)/1 Cinzel,serif;color:#f2a740;font-variant-numeric:tabular-nums}
+.clock span{font-size:12px;color:#c3cee2}
+.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr));gap:8px 14px;font-size:14px}
+.who b{display:block;font-size:11.5px;color:#9fb0cc;font-weight:600}
+.live{display:inline-flex;gap:6px;align-items:center;background:var(--flame);color:#fff;font-weight:700;font-size:13px;padding:5px 12px;border-radius:999px}
+.live::before{content:"";width:8px;height:8px;border-radius:50%;background:#fff;animation:pulse 1.2s infinite}
+@keyframes pulse{50%{opacity:.3}}
+.scrollcue{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);color:#c3cee2;font-size:12px;text-decoration:none}
+/* horários */
+.marq{background:linear-gradient(90deg,#c5761a,#f2a740,#c5761a);color:#1a1205;overflow:hidden;white-space:nowrap;position:relative;z-index:3}
+.mtrack{display:inline-flex;gap:28px;align-items:center;padding:14px 0;animation:marq 36s linear infinite;font:600 italic 22px 'Cormorant Garamond',serif}
+.mtrack i{font-style:normal;font-size:13px;opacity:.7}
+@keyframes marq{to{transform:translateX(-50%)}}
+.prog-bar{position:fixed;top:0;left:0;height:3px;width:0;z-index:70;background:linear-gradient(90deg,#f2a740,#e2452b)}
+.totop{position:fixed;right:18px;bottom:18px;width:48px;height:48px;border-radius:50%;background:var(--navy);color:#f2a740;display:grid;place-items:center;text-decoration:none;font-weight:700;font-size:18px;box-shadow:0 12px 30px -10px rgba(7,18,42,.7);opacity:0;transform:translateY(20px);transition:opacity .3s,transform .3s;z-index:45;border:1px solid rgba(242,167,64,.5)}
+.totop.on{opacity:1;transform:none}
+.times{margin-top:28px;position:relative;z-index:2;padding:0 max(5vw,16px)}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;max-width:1180px;margin:0 auto}
+.tcard{background:var(--card);border:1px solid var(--hair);border-radius:20px;padding:24px 26px;box-shadow:0 30px 50px -36px rgba(7,18,42,.7);position:relative;overflow:hidden;transition:transform .35s}
+.tcard:hover{transform:translateY(-4px)}
+.tcard::after{content:'';position:absolute;left:26px;right:26px;bottom:0;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:.6}
+.tcard .d{font-size:13px;font-weight:700;color:var(--gold)}
+.tcard .h{font:600 44px/1 'Cormorant Garamond',serif;margin:6px 0}
+.tcard p{margin:0;color:var(--mute);font-size:14.5px}
+/* palavra */
+.word{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,70px);align-items:center}
+@media(max-width:860px){.word{grid-template-columns:minmax(0,1fr)}}
+.word blockquote{margin:0;font:500 italic clamp(30px,4vw,50px)/1.2 "Cormorant Garamond",serif;position:relative}
+.word blockquote::before{content:"“";position:absolute;right:100%;margin-right:.08em;top:-.12em;font-size:2.2em;line-height:1;color:var(--gold);opacity:.35}
+@media(max-width:1300px){.word blockquote::before{display:none}}
+.word cite{display:block;margin-top:16px;font:700 15px Montserrat,sans-serif;color:var(--gold);font-style:normal}
+.word .r{font-size:17px;margin:0}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.small{font-size:12.5px;color:var(--mute);margin-top:14px}
+/* ministérios */
+.dark{background:linear-gradient(180deg,#0b1a3b,#07122a);color:#f1ece4}
+.dark .sub{color:#b5c2d8}.dark h2 em{color:#f2a740}.dark .kick{color:#f2a740}
+.mgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+@media(max-width:1100px){.mgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.mgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+.min{position:relative;text-align:left;background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:24px;min-height:190px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;transition:transform .3s,border-color .3s}
+
+.min::before{content:'';position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(242,167,64,.18) 50%,transparent 70%);transform:translateX(-100%);transition:transform .8s}
+.min:hover::before{transform:translateX(100%)}
+.min:hover,.min[aria-expanded=true]{transform:translateY(-4px);border-color:#f2a740}
+.min svg{position:absolute;top:20px;left:22px;width:40px;height:40px;color:#f2a740}
+.min b{font:700 20px Cinzel,serif;color:#fff}
+.min span{color:#b5c2d8;font-size:14px;margin-top:4px}
+.serve{display:inline-block;margin-top:10px;color:#f2a740;font-weight:700;text-decoration:none}
+.min .more{max-height:0;overflow:hidden;transition:max-height .4s;color:#dbe3f0;font-size:14.5px}
+.min[aria-expanded=true] .more{max-height:260px;margin-top:10px}
+/* eventos */
+.ev{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.evc{display:grid;grid-template-columns:120px minmax(0,1fr);border-radius:22px;overflow:hidden;background:var(--card);border:1px solid var(--line);box-shadow:0 20px 40px -32px rgba(7,18,42,.6)}
+.evd{background:linear-gradient(160deg,#f6b54d,#c5761a);color:#1a1205;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:18px 8px;text-align:center}
+.evd b{font:700 40px/1 Cinzel,serif}.evd span{font-weight:700;font-size:13px;text-transform:capitalize}
+.evb{padding:20px 22px}.evb h3{font:700 21px/1.2 Cinzel,serif;margin:0 0 6px}.evb p{margin:0 0 12px;color:var(--mute);font-size:14.5px}
+.evb a{font-weight:700;font-size:14px;color:var(--gold);text-decoration:none}
+@media(max-width:460px){.evc{grid-template-columns:minmax(0,1fr)}.evd{flex-direction:row;gap:10px;justify-content:flex-start;padding:12px 20px}}
+/* devocionais */
+.alt{background:var(--goldsoft)}
+.dtabs{display:inline-flex;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px;margin-bottom:24px}
+.dtab{border:0;background:transparent;border-radius:999px;padding:10px 22px;min-height:44px;font-weight:700;font-size:15px}
+.dtab[aria-pressed=true]{background:var(--navy);color:#fff}
+.dev{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(20px,4vw,50px)}
+@media(max-width:860px){.dev{grid-template-columns:minmax(0,1fr)}}
+.devside{background:linear-gradient(160deg,#1d3d74,#0b1a3b);color:#fff;border-radius:24px;padding:30px;align-self:start;position:relative;overflow:hidden}
+.devside::after{content:"";position:absolute;right:-40px;bottom:-40px;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,rgba(242,167,64,.35),transparent 70%)}
+.devside .day{font-size:13px;font-weight:700;color:#f2a740}
+.devside h3{font:700 28px/1.15 Cinzel,serif;margin:8px 0 16px}
+.devside blockquote{margin:0;font:500 italic 22px/1.35 "Cormorant Garamond",serif}
+.devside cite{display:block;margin-top:10px;font-size:13px;font-weight:700;color:#f2a740;font-style:normal}
+.devbody p{margin:0 0 14px;max-width:64ch;font-size:16.5px}
+.devbody strong{color:var(--gold)}
+.prayer{border-left:3px solid var(--flame);padding:12px 18px;background:var(--card);border-radius:0 14px 14px 0;font-style:italic}
+.pager{display:flex;gap:8px;align-items:center;margin-top:16px;color:var(--mute);font-size:14px}
+.pager button{min-width:44px;min-height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);font-weight:700}
+.pager button:disabled{opacity:.35;cursor:default}
+/* escalas */
+.me{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px 20px;margin-bottom:18px}
+.me label{display:block;font-size:13px;font-weight:700;color:var(--mute);margin-bottom:6px}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+input,select,textarea{font:16px Montserrat,sans-serif;min-height:48px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+textarea{padding:12px 14px;min-height:96px;resize:vertical}
+.me input{flex:1 1 220px;width:auto}
+.found{list-style:none;padding:0;margin:12px 0 0}
+.found li{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:9px 0;border-top:1px solid var(--line);font-size:15px}
+.found b{color:var(--gold)}
+.found a{font-size:13px;font-weight:700;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+.bar{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:16px 0}
+.seg{display:flex;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px}
+.seg button{border:0;background:transparent;min-height:40px;padding:0 18px;border-radius:999px;font-weight:600;font-size:14px}
+.seg button[aria-pressed=true]{background:var(--navy);color:#fff}
+.filters,.months{display:flex;gap:6px;flex-wrap:wrap}
+.filters{margin-bottom:16px}
+.draft{background:var(--flame);color:#fff;padding:10px 16px;border-radius:12px;font-weight:600;font-size:14px;margin-bottom:14px}
+.card{display:grid;grid-template-columns:110px minmax(0,1fr);background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-bottom:12px;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-2px);box-shadow:0 16px 30px -24px rgba(7,18,42,.7)}
+.card.past{opacity:.5}.card.next{box-shadow:0 0 0 2px var(--gold)}
+.dblock{background:var(--navy);color:#fff;text-align:center;padding:16px 8px;display:flex;flex-direction:column;justify-content:center}
+.card.hi .dblock{background:linear-gradient(160deg,#f6b54d,#c5761a);color:#1a1205}
+.dblock .n{font:700 30px/1 Cinzel,serif}.dblock .w{font-size:12px;font-weight:700;margin-top:6px}.dblock .h{font-size:13px;opacity:.85}
+.cbody{padding:14px 18px}
+.cbody .t{font-weight:700;font-size:17px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.tag{font-size:11px;font-weight:700;background:var(--flame);color:#fff;border-radius:999px;padding:2px 8px}
+.cbody .s{color:var(--mute);font-size:13px}
+.mins{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px 20px;margin-top:10px}
+.mn h4{margin:0 0 3px;font-size:12px;font-weight:700;color:var(--gold)}
+.mn p{margin:0;font-size:14px}.mn p i{font-style:normal;color:var(--mute)}
+@media(max-width:560px){.card{grid-template-columns:minmax(0,1fr)}.dblock{flex-direction:row;gap:12px;align-items:baseline;justify-content:flex-start;padding:10px 16px}.dblock .n{font-size:24px}}
+.esc{margin-bottom:28px}.esc h3{font:700 20px/1.2 Cinzel,serif;margin:0 0 8px}
+.grp{display:inline-block;background:var(--navy);color:#fff;font-size:12px;font-weight:700;padding:5px 12px;border-radius:6px;margin:10px 0 6px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th{font-size:12px;text-align:left;color:var(--mute);font-weight:600;padding:10px 12px;border-bottom:1px solid var(--line)}
+td{padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+td.dt{font-weight:700;color:var(--gold);white-space:nowrap;width:84px}
+td .x{display:block;font-size:13px;color:var(--mute);margin-top:3px}
+mark{background:#f2a740;color:#1a1205;border-radius:3px;padding:0 2px}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:calc(8em + 12px);text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute);font-size:12px;font-weight:600}.stack td:empty{display:none}td.dt{width:auto}}
+.esc-sec{background:radial-gradient(80% 60% at 100% 0%,rgba(242,167,64,.12),transparent 60%),radial-gradient(60% 50% at 0% 100%,rgba(29,61,116,.10),transparent 60%),var(--bg)}
+.esc-sec .months .chip{min-height:44px;padding:0 20px;font-family:Cinzel,serif;letter-spacing:.04em}
+.me{background:linear-gradient(135deg,var(--card),var(--goldsoft));border:1px solid var(--hair);border-radius:24px;padding:22px 24px;margin-bottom:22px;box-shadow:0 30px 60px -48px rgba(7,18,42,.8)}
+.me input{background:var(--card)}
+.mine{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:10px;margin-top:16px}
+.mine:empty{display:none}
+.mine .td b{color:#fff}.mine .tb b,.mine .mhead b{color:var(--ink)}.mine .av{color:#fff}
+.emins{align-items:start}
+.mhead{grid-column:1/-1;display:flex;align-items:center;gap:14px;margin-bottom:4px}
+.mhead .av{width:48px;height:48px;font-size:17px}
+.mhead b{font:600 24px/1.1 'Cormorant Garamond',serif;display:block}.mhead span{font-size:13.5px;color:var(--mute)}
+.ticket{position:relative;display:grid;grid-template-columns:64px minmax(0,1fr);gap:0;background:var(--card);border:1px solid var(--hair);border-radius:16px;overflow:hidden;animation:up .5s both;animation-delay:calc(var(--i,0)*60ms)}
+.ticket .td{background:var(--c,var(--navy));color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:10px 4px;position:relative}
+.ticket .td::after{content:'';position:absolute;right:-6px;top:50%;width:12px;height:12px;border-radius:50%;background:var(--bg);transform:translateY(-50%)}
+.ticket .td b{font:600 28px/1 'Cormorant Garamond',serif}.ticket .td span{font:600 10px Cinzel,serif;letter-spacing:.12em;opacity:.85}
+.ticket .tb{padding:12px 14px;display:flex;flex-direction:column;gap:2px}
+.ticket .tb b{font-size:14.5px}.ticket .tb span{font-size:12.5px;color:var(--mute)}
+.ticket .tb a{font-size:12.5px;font-weight:700;color:var(--gold);text-decoration:none;margin-top:4px}
+.mine .none{grid-column:1/-1;color:var(--mute)}
+.av{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font:700 11px Montserrat,sans-serif;color:#fff;background:var(--c,#16305e);box-shadow:0 0 0 2px var(--card)}
+.pill{display:inline-flex;align-items:center;gap:7px;padding:3px 12px 3px 3px;border-radius:999px;background:var(--bg);border:1px solid var(--line);font-size:13.5px;font-weight:600;margin:3px 6px 3px 0;transition:transform .2s,border-color .2s}
+.pill:hover{transform:translateY(-2px);border-color:var(--gold)}
+.pill.hit{background:#f2a740;border-color:#f2a740;color:#1a1205;box-shadow:0 6px 16px -6px #e0851f}
+.ecard{display:grid;grid-template-columns:118px minmax(0,1fr);background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;margin-bottom:16px;transition:transform .3s,box-shadow .3s;animation:up .55s both;animation-delay:calc(var(--i,0)*70ms)}
+.ecard:hover{transform:translateY(-3px);box-shadow:0 26px 50px -36px rgba(7,18,42,.8)}
+.ecard.past{opacity:.5;filter:saturate(.6)}
+.ecard.nx{border-color:transparent;box-shadow:0 0 0 2px #f2a740,0 30px 60px -36px rgba(226,69,43,.6);position:relative}
+.ecard.nx::before{content:'';position:absolute;inset:-2px;border-radius:24px;padding:2px;background:conic-gradient(from var(--a,0deg),#f2a740,#e2452b,#f8cf86,#f2a740);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:spin 4s linear infinite;pointer-events:none}
+@property --a{syntax:'<angle>';inherits:false;initial-value:0deg}
+@keyframes spin{to{--a:360deg}}
+.edate{background:linear-gradient(170deg,#1d3d74,#0b1a3b);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:18px 8px;gap:4px;position:relative}
+.ecard.hi .edate{background:linear-gradient(170deg,#f6b54d,#c5761a);color:#1a1205}
+.edate b{font:600 50px/0.85 'Cormorant Garamond',serif}
+.edate .w{font:600 11px Cinzel,serif;letter-spacing:.14em}
+.edate .h{font-size:13px;font-weight:600;opacity:.9;background:rgba(255,255,255,.14);border-radius:999px;padding:2px 10px;margin-top:4px}
+.ebody{padding:18px 22px}
+.ehead{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:4px}
+.ehead .t{font:600 24px/1.15 'Cormorant Garamond',serif}
+.ehead .cdn{margin-left:auto;font-size:12.5px;font-weight:700;color:var(--flame);font-variant-numeric:tabular-nums}
+.ebody .s{color:var(--mute);font-size:13.5px}
+.emins{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px;margin-top:14px}
+.emin{border-radius:16px;padding:12px 14px;background:linear-gradient(160deg,color-mix(in srgb,var(--c) 9%,transparent),transparent);border:1px solid color-mix(in srgb,var(--c) 22%,transparent)}
+.emh{display:flex;align-items:center;gap:8px;font:600 12px Cinzel,serif;letter-spacing:.08em;color:var(--c);margin-bottom:6px}
+.emh i{width:28px;height:28px;border-radius:9px;display:grid;place-items:center;background:var(--c);color:#fff;font-style:normal}
+.emh svg{width:16px;height:16px}
+.erole{display:flex;align-items:flex-start;gap:8px;flex-wrap:wrap;padding:3px 0}
+.erole{flex-wrap:nowrap}.erole small{flex:0 0 78px;font-size:11.5px;color:var(--mute);font-weight:600;margin-top:9px}.erole>.pill:first-of-type{margin-left:0}.erole .pills{display:flex;flex-wrap:wrap}
+.erole .x{font-size:13px;color:var(--mute)}
+@media(max-width:560px){.ecard{grid-template-columns:minmax(0,1fr)}.edate{flex-direction:row;justify-content:flex-start;gap:12px;padding:12px 18px}.edate b{font-size:34px}.ebody{padding:14px 16px}}
+.esc h3{display:flex;align-items:center;gap:10px;font:600 26px 'Cormorant Garamond',serif;margin:0 0 10px}
+.esc h3 i{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:var(--c);color:#fff;font-style:normal}.esc h3 svg{width:18px;height:18px}
+.esc table{box-shadow:0 20px 40px -36px rgba(7,18,42,.7)}
+.esc th{background:color-mix(in srgb,var(--c) 10%,var(--card));color:var(--ink)}
+.esc tbody tr:nth-child(even) td{background:color-mix(in srgb,var(--c) 4%,transparent)}
+.esc .grp{background:var(--c)}
+.filters .chip svg{width:15px;height:15px}
+.filters .chip[aria-pressed=true]{background:var(--c,var(--navy));border-color:var(--c,var(--navy))}
+.hint{font-size:13px;color:var(--mute)}
+@media(max-width:600px){#filters{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}#filters .chip{flex:none}}
+/* trilho de datas */
+.rail{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 20px;margin-bottom:8px;scrollbar-width:thin}
+.rd{flex:1 0 92px;max-width:150px;scroll-snap-align:start;border:1px solid var(--line);background:var(--card);border-radius:18px;padding:12px 8px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:2px;transition:transform .25s,box-shadow .25s,background .25s;position:relative}
+.rd:hover{transform:translateY(-3px)}
+.rd .w{font:600 10.5px Cinzel,serif;letter-spacing:.14em;color:var(--mute)}
+.rd b{font:600 34px/1 'Cormorant Garamond',serif}
+.rd .h{font-size:12px;color:var(--mute);font-weight:600}
+.rd.sp::after{content:'';position:absolute;top:8px;right:8px;width:7px;height:7px;border-radius:50%;background:#f2a740}
+.rd.nx .w{color:var(--flame)}
+.rd.nx::before{content:'Próximo';position:absolute;bottom:-9px;left:50%;transform:translateX(-50%);background:var(--flame);color:#fff;font:700 9.5px Montserrat,sans-serif;padding:2px 8px;border-radius:999px;letter-spacing:.04em}
+.rd.past{opacity:.5}
+.rd[aria-selected=true]{background:linear-gradient(170deg,#1d3d74,#07122a);color:#fff;border-color:transparent;box-shadow:0 18px 34px -18px rgba(7,18,42,.8)}
+.rd[aria-selected=true] .w,.rd[aria-selected=true] .h{color:#f2a740}
+/* ficha do culto */
+.sheet{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.6fr);border-radius:28px;overflow:hidden;background:var(--card);border:1px solid var(--hair);box-shadow:0 50px 90px -60px rgba(7,18,42,.9);animation:sheetIn .5s cubic-bezier(.2,.7,.2,1)}
+@keyframes sheetIn{from{opacity:0;transform:translateY(14px) scale(.99)}}
+@media(max-width:880px){.sheet{grid-template-columns:minmax(0,1fr)}}
+.sh-l{position:relative;overflow:hidden;color:#fff;padding:clamp(24px,3vw,36px);display:flex;flex-direction:column;gap:6px;background:radial-gradient(120% 80% at 0% 0%,rgba(242,167,64,.28),transparent 55%),linear-gradient(170deg,#1d3d74,#07122a)}
+.sh-l.gold{background:radial-gradient(120% 80% at 100% 0%,rgba(255,255,255,.35),transparent 55%),linear-gradient(170deg,#f6b54d,#b5651a);color:#1a1205}
+.sh-l .crest2{position:absolute;right:-60px;top:38%;width:230px;opacity:.08;pointer-events:none}
+.sh-l .k2{font:600 11px Cinzel,serif;letter-spacing:.16em;color:#f2a740}
+.sh-l.gold .k2{color:#1a1205;opacity:.75}
+.sh-l .big{font:600 clamp(80px,10vw,120px)/.85 'Cormorant Garamond',serif;margin-top:8px}
+.sh-l .wk2{font:600 14px Cinzel,serif;letter-spacing:.18em;text-transform:uppercase}
+.sh-l h3{font:600 clamp(26px,2.6vw,32px)/1.12 'Cormorant Garamond',serif;margin:18px 0 2px}
+.sh-l .meta{font-size:14px;opacity:.85}
+.sh-l .cdown{margin-top:14px;display:inline-flex;align-self:flex-start;gap:8px;align-items:center;background:rgba(255,255,255,.1);border:1px solid rgba(242,167,64,.45);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:700;font-variant-numeric:tabular-nums}
+.sh-l.gold .cdown{background:rgba(255,255,255,.3);border-color:rgba(26,18,5,.25)}
+.sh-l .acts{display:flex;flex-direction:column;gap:8px;margin-top:auto;padding-top:24px;position:relative}
+.sh-l .acts a,.sh-l .acts button{display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;border-radius:999px;font-weight:700;font-size:14px;text-decoration:none;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:inherit}
+.sh-l .acts .pri{background:#f2a740;color:#1a1205;border-color:#f2a740}
+.sh-l.gold .acts .pri{background:#07122a;color:#fff;border-color:#07122a}
+.sh-l .nav2{display:flex;gap:8px;position:absolute;top:22px;right:22px}
+.sh-l .nav2 button{width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:inherit;font-size:18px}
+.sh-r{padding:clamp(20px,3vw,34px)}
+.mgrp{padding:4px 0 18px;margin-bottom:14px;border-bottom:1px solid var(--line)}
+.mgrp:last-child{border:0;margin:0;padding-bottom:0}
+.mgh{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.mgh i{width:32px;height:32px;border-radius:10px;display:grid;place-items:center;background:var(--c);color:#fff;font-style:normal;box-shadow:0 8px 16px -8px var(--c)}
+.mgh svg{width:16px;height:16px}
+.mgh b{font:600 22px 'Cormorant Garamond',serif}
+.mgh span{margin-left:auto;font-size:12px;color:var(--mute)}
+.rrow{display:grid;grid-template-columns:130px minmax(0,1fr);gap:12px;align-items:center;padding:7px 0}
+.rrow>small{font-size:12px;font-weight:600;color:var(--mute);letter-spacing:.02em}
+.who2{display:flex;flex-wrap:wrap;gap:8px 16px}
+.per{display:flex;align-items:center;gap:10px;padding:2px 10px 2px 2px;border-radius:999px;transition:background .2s}
+.per .av{width:36px;height:36px;font-size:12.5px}
+.per b{font-size:14.5px;font-weight:600}
+.per.hit{background:#f2a740;color:#1a1205;box-shadow:0 8px 18px -8px #e0851f}
+.rrow .x{font-size:13px;color:var(--mute)}
+@media(max-width:520px){.rrow{grid-template-columns:minmax(0,1fr);gap:4px}}
+/* quadro do mês */
+.mxw{overflow:auto;border-radius:22px;border:1px solid var(--hair);background:var(--card);box-shadow:0 40px 80px -60px rgba(7,18,42,.9);max-height:78vh}
+.mx{border:0;border-radius:0;border-collapse:separate;border-spacing:0;min-width:100%}
+.mx th,.mx td{border-bottom:1px solid var(--line);padding:10px 12px;white-space:nowrap;vertical-align:middle;background:var(--card)}
+.mx thead th{position:sticky;top:0;z-index:2;text-align:center;background:var(--card);border-bottom:2px solid var(--hair)}
+.mx thead th .d{display:block;font:600 26px/1 'Cormorant Garamond',serif;color:var(--ink)}
+.mx thead th .w{font:600 10px Cinzel,serif;letter-spacing:.14em;color:var(--mute)}
+.mx thead th.sp .d{color:var(--gold)}
+.mx thead th.nx{background:linear-gradient(180deg,rgba(226,69,43,.1),var(--card))}.mx thead th.nx .w{color:var(--flame)}
+.mx .fc{position:sticky;left:0;z-index:1;text-align:left;font-size:13px;font-weight:600;color:var(--mute);min-width:150px;box-shadow:1px 0 0 var(--line)}
+.mx thead .fc{z-index:3}
+.mx tr.gh td{background:color-mix(in srgb,var(--c) 10%,var(--card));border-bottom:1px solid color-mix(in srgb,var(--c) 25%,transparent)}
+.mx tr.gh .fc{color:var(--c);font:600 13px Cinzel,serif;letter-spacing:.08em;display:flex;align-items:center;gap:8px}
+.mx tr.gh .fc i{width:24px;height:24px;border-radius:8px;display:grid;place-items:center;background:var(--c);color:#fff;font-style:normal}
+.mx tr.gh .fc svg{width:13px;height:13px}
+.mx td.c{min-width:140px}
+.mx td.past,.mx th.past{opacity:.45}
+.mx td.nx{background:color-mix(in srgb,var(--flame) 4%,var(--card))}
+.mini{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:600;padding:2px 8px 2px 2px;border-radius:999px;margin:2px 0}
+.mini .av{width:24px;height:24px;font-size:9.5px;box-shadow:none}
+.mini.hit{background:#f2a740;color:#1a1205}
+.mx .dash{color:var(--line)}
+/* agenda: destaques */
+.fwrap{position:relative;margin:0 0 34px}
+.frail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 44px;margin-bottom:-24px;scrollbar-width:none}
+.frail::-webkit-scrollbar{display:none}
+.poster{flex:0 0 clamp(260px,30%,340px);scroll-snap-align:start;aspect-ratio:4/5;border-radius:26px;position:relative;overflow:hidden;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:24px;isolation:isolate;box-shadow:0 22px 34px -26px rgba(7,18,42,.85);transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.poster:hover{transform:translateY(-6px)}
+.poster::before{content:'';position:absolute;inset:0;z-index:-2;background:var(--art)}
+.poster::after{content:'';position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(115deg,rgba(255,255,255,.035) 0 2px,transparent 2px 22px),linear-gradient(180deg,transparent 35%,rgba(5,12,30,.85))}
+.poster .wm{position:absolute;top:-18px;right:10px;font:600 190px/1 'Cormorant Garamond',serif;color:rgba(255,255,255,.1);z-index:-1;pointer-events:none}
+.poster .lg{position:absolute;top:20px;left:22px;width:40px;opacity:.95}
+.poster .cat{position:absolute;top:24px;right:22px;font:700 10.5px Montserrat,sans-serif;letter-spacing:.08em;text-transform:uppercase;background:rgba(255,255,255,.16);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.25);padding:5px 10px;border-radius:999px}
+.poster .when{font:600 12px Cinzel,serif;letter-spacing:.16em;color:#f8cf86}
+.poster h3{font:600 32px/1.05 'Cormorant Garamond',serif;margin:8px 0 6px;text-wrap:balance}
+.poster p{margin:0 0 16px;font-size:13.5px;color:#d5deee;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.poster .pa{display:flex;gap:8px}
+.poster .pa a{flex:1;text-align:center;font-weight:700;font-size:13px;border-radius:999px;padding:10px 12px;text-decoration:none;color:#1a1205;background:#f2a740}
+.poster .pa a.gh{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.3)}
+.fhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.fhead span{font:600 12px Cinzel,serif;letter-spacing:.16em;color:var(--mute);text-transform:uppercase}
+.fnav{display:flex;gap:8px}
+.nextup{display:flex;align-items:center;gap:12px;background:var(--navy);color:#fff;border:1px solid rgba(242,167,64,.4);border-radius:999px;padding:8px 8px 8px 18px;font-size:13.5px;box-shadow:0 16px 30px -18px rgba(7,18,42,.8)}
+.nextup:empty{display:none}
+.nextup b{color:#f8cf86}
+.nextup .cd{background:#f2a740;color:#1a1205;border-radius:999px;padding:6px 12px;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.fnav button{width:46px;height:46px;border-radius:50%;border:1px solid var(--hair);background:var(--card);color:var(--gold);font-size:20px;box-shadow:0 10px 20px -14px rgba(7,18,42,.6)}
+@media(max-width:700px){.fnav{display:none}.poster{flex-basis:80%}.nextup{font-size:12.5px;padding-left:14px}}
+/* agenda: topo em revista */
+.ahero{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:22px;margin-bottom:46px}
+@media(max-width:940px){.ahero{grid-template-columns:minmax(0,1fr)}}
+.afeat{position:relative;border-radius:28px;overflow:hidden;color:#fff;min-height:440px;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(24px,3.4vw,40px);isolation:isolate;box-shadow:0 40px 70px -50px rgba(7,18,42,.95)}
+.afeat .bg{position:absolute;inset:0;z-index:-2;background:var(--art);transition:opacity .6s}
+.afeat::after{content:'';position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(115deg,rgba(255,255,255,.035) 0 2px,transparent 2px 24px),linear-gradient(180deg,transparent 30%,rgba(5,12,30,.8))}
+.afeat .wm{position:absolute;right:20px;top:-30px;font:600 clamp(180px,24vw,280px)/1 'Cormorant Garamond',serif;color:rgba(255,255,255,.09);z-index:-1;pointer-events:none}
+.afeat .top{position:absolute;top:24px;left:28px;right:28px;display:flex;justify-content:space-between;align-items:center}
+.afeat .top img{width:48px}
+.afeat .cat{font:700 11px Montserrat,sans-serif;letter-spacing:.08em;text-transform:uppercase;background:rgba(255,255,255,.16);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.25);padding:6px 12px;border-radius:999px}
+.afeat .row{display:flex;gap:22px;align-items:flex-end;flex-wrap:wrap}
+.afeat .dbx{flex:none;background:rgba(255,255,255,.12);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.25);border-radius:20px;padding:12px 18px;text-align:center}
+.afeat .dbx b{display:block;font:600 54px/0.9 'Cormorant Garamond',serif;color:#f8cf86}
+.afeat .dbx span{font:600 11px Cinzel,serif;letter-spacing:.14em}
+.afeat .txt{flex:1 1 260px}
+.afeat .when{font:600 12px Cinzel,serif;letter-spacing:.16em;color:#f8cf86}
+.afeat h3{font:600 clamp(32px,3.6vw,46px)/1.02 'Cormorant Garamond',serif;margin:6px 0 8px;text-wrap:balance}
+.afeat p{margin:0;color:#dbe3f0;font-size:14.5px;max-width:52ch}
+.afeat .pa{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.afeat .pa a{font-weight:700;font-size:14px;border-radius:999px;padding:12px 20px;text-decoration:none;color:#1a1205;background:#f2a740}
+.afeat .pa a.gh{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.3)}
+.afeat .dots{position:absolute;bottom:22px;right:26px;display:flex;gap:6px}
+.afeat .dots button{width:9px;height:9px;padding:0;border-radius:999px;border:0;background:rgba(255,255,255,.4);transition:width .3s}
+.afeat .dots button[aria-pressed=true]{width:26px;background:#f2a740}
+.afeat .in{animation:sheetIn .6s cubic-bezier(.2,.7,.2,1)}
+.anext{background:var(--card);border:1px solid var(--hair);border-radius:28px;padding:22px 22px 10px;box-shadow:0 30px 60px -50px rgba(7,18,42,.9);display:flex;flex-direction:column}
+.anh{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px}
+.anh b{font:600 26px 'Cormorant Garamond',serif}.anh span{font-size:12px;color:var(--mute)}
+.nx2{display:grid;grid-template-columns:54px minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.nx2:first-of-type{border-top:0}
+.nx2 .dtile{border-radius:14px;text-align:center;padding:6px 0;background:color-mix(in srgb,var(--k) 12%,transparent);color:var(--k)}
+.nx2 .dtile b{display:block;font:600 24px/1 'Cormorant Garamond',serif}
+.nx2 .dtile span{font:600 9.5px Cinzel,serif;letter-spacing:.12em}
+.nx2 .tx b{display:block;font-size:15px;font-weight:600;line-height:1.25}
+.nx2 .tx span{font-size:12.5px;color:var(--mute)}
+.nx2 .tx .hj{color:var(--flame);font-weight:700}
+.plus{width:36px;height:36px;border-radius:50%;border:1px solid var(--hair);display:grid;place-items:center;color:var(--gold);text-decoration:none;font-size:18px;font-weight:700;transition:background .2s,color .2s}
+.plus:hover{background:var(--gold);color:#fff}
+.amonth h3{font:600 30px 'Cormorant Garamond',serif;margin:0 0 14px}
+/* agenda: semanas em cartões */
+.wgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media(max-width:820px){.wgrid{grid-template-columns:minmax(0,1fr)}}
+.wcard{background:var(--card);border:1px solid var(--hair);border-radius:22px;overflow:hidden;box-shadow:0 26px 50px -44px rgba(7,18,42,.9);animation:up .55s both;animation-delay:calc(var(--i,0)*70ms)}
+.wcard.past{opacity:.55}
+.wcard.cur{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold),0 26px 50px -40px rgba(197,118,26,.6)}
+.wcard header{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;background:linear-gradient(90deg,color-mix(in srgb,var(--navy) 8%,transparent),transparent);border-bottom:1px solid var(--line)}
+.wcard header b{font:600 13px Cinzel,serif;letter-spacing:.1em}
+.wcard header span{font-size:12px;color:var(--mute)}
+.wcard header .now{background:var(--flame);color:#fff;font-weight:700;font-size:10.5px;padding:3px 9px;border-radius:999px;margin-left:8px;letter-spacing:.04em}
+.wr{display:grid;grid-template-columns:58px minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px 20px;border-top:1px solid var(--line);transition:background .2s}
+.wr:first-of-type{border-top:0}
+.wr:hover{background:color-mix(in srgb,var(--gold) 5%,transparent)}
+.wr.past{opacity:.45}
+.wr .dd{display:flex;flex-direction:column;align-items:center;border-left:3px solid var(--k);padding-left:4px}
+.wr .dd b{font:600 30px/0.95 'Cormorant Garamond',serif}
+.wr .dd span{font:600 9.5px Cinzel,serif;letter-spacing:.12em;color:var(--k)}
+.wr .tt2{font:600 19px/1.2 'Cormorant Garamond',serif}
+.wr .ss2{font-size:12.5px;color:var(--mute)}
+.wr .rt{display:flex;align-items:center;gap:10px}
+.wr .rt b{font-size:13.5px;white-space:nowrap}
+.tg{display:inline-block;font:700 10px Montserrat,sans-serif;letter-spacing:.04em;padding:3px 9px;border-radius:999px;margin-left:8px;vertical-align:middle;line-height:1.3}
+.wr .tt2 .tg{position:relative;top:-2px}
+@media(max-width:600px){.wr{grid-template-columns:48px minmax(0,1fr) auto;gap:10px;padding:12px 14px}.wr .tt2{font-size:17px}.wr .rt{flex-direction:column;gap:4px}.afeat{min-height:0;padding:96px 20px 44px}.afeat .dbx{padding:8px 14px}.afeat .dbx b{font-size:40px}.afeat .wm{font-size:160px}}
+/* agenda: barra */
+.atool{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:18px;padding-bottom:14px;border-bottom:1px solid var(--hair)}
+.aright{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+@media(max-width:700px){.aview{display:none}}
+/* agenda: calendário grande */
+.bigcal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border:1px solid var(--hair);border-radius:24px;overflow:hidden;background:var(--card);box-shadow:0 40px 80px -60px rgba(7,18,42,.9)}
+.bigcal .h{font:600 11px Cinzel,serif;letter-spacing:.14em;color:var(--mute);text-align:center;padding:12px 0;border-bottom:1px solid var(--line);background:var(--bg)}
+.bigcal .c{min-height:118px;padding:8px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:4px}
+.bigcal .c:nth-child(7n){border-right:0}
+.bigcal .c.out{background:color-mix(in srgb,var(--bg) 60%,transparent)}
+.bigcal .c.past .n,.bigcal .c.past .ev2{opacity:.45}
+.bigcal .n{font:600 20px/1 'Cormorant Garamond',serif;width:32px;height:32px;display:grid;place-items:center;border-radius:50%}
+.bigcal .c.today .n{background:var(--flame);color:#fff}
+.ev2{display:block;font-size:11.5px;font-weight:600;line-height:1.25;padding:5px 7px;border-radius:8px;text-decoration:none;color:var(--ink);background:color-mix(in srgb,var(--k) 12%,transparent);border-left:3px solid var(--k);transition:transform .2s}
+.ev2:hover{transform:translateX(2px)}
+.ev2 b{display:block;font-size:10.5px;color:var(--k)}
+/* cadastro */
+.reg{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,60px);align-items:start}
+@media(max-width:900px){.reg{grid-template-columns:minmax(0,1fr)}}
+.regside ul{list-style:none;padding:0;margin:22px 0 0}
+.regside li{display:flex;gap:12px;padding:10px 0;color:#dbe3f0}
+.regside li b{flex:none;width:30px;height:30px;border-radius:50%;background:#f2a740;color:#1a1205;display:grid;place-items:center;font-size:14px}
+.form{background:var(--card);color:var(--ink);border-radius:24px;padding:clamp(20px,3vw,34px);box-shadow:0 30px 60px -40px rgba(0,0,0,.7)}
+.types{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:20px}
+.types button{border:1px solid var(--line);background:var(--bg);border-radius:14px;padding:12px 8px;min-height:64px;font-weight:700;font-size:14px}
+.types button span{display:block;font-weight:500;font-size:12px;color:var(--mute)}
+.types button[aria-pressed=true]{border-color:var(--gold);box-shadow:inset 0 0 0 1px var(--gold);background:var(--goldsoft)}
+@media(max-width:700px){.types{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.fgrid .full{grid-column:1/-1}
+@media(max-width:560px){.fgrid{grid-template-columns:minmax(0,1fr)}}
+.field label{display:block;font-size:13px;font-weight:700;margin-bottom:6px}
+.field .req{color:var(--flame)}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;color:var(--mute);margin:16px 0}
+.consent input{width:20px;height:20px;min-height:0;flex:none;margin-top:2px}
+.err{color:var(--flame);font-size:13.5px;font-weight:600;min-height:20px;margin:4px 0}
+.okbox{text-align:center;padding:20px 0}
+.okbox h3{font:700 26px Cinzel,serif;margin:10px 0}
+.okbox pre{text-align:left;white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;font:14px/1.5 Montserrat,sans-serif;max-height:240px;overflow:auto}
+.prog{background:linear-gradient(180deg,var(--bg),var(--goldsoft))}
+.mnav{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--hair);border-radius:999px;padding:5px}
+.mnav button{width:42px;height:42px;border-radius:50%;border:0;background:transparent;font-size:20px;color:var(--gold)}
+.mnav button:hover{background:var(--goldsoft)}
+.mnav span{font:600 14px Cinzel,serif;letter-spacing:.06em;min-width:118px;text-align:center;text-transform:capitalize}
+.pgrid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(22px,4vw,48px);align-items:start}
+@media(max-width:940px){.pgrid{grid-template-columns:minmax(0,1fr)}}
+.pfilt{display:flex;gap:4px;flex-wrap:wrap;margin-bottom:18px}
+.pfilt button{border:0;background:transparent;min-height:40px;padding:0 4px;margin-right:18px;font-weight:600;font-size:14.5px;color:var(--mute);border-bottom:2px solid transparent}
+.pfilt button[aria-pressed=true]{color:var(--ink);border-color:var(--gold)}
+.wk{font:600 12px Cinzel,serif;letter-spacing:.12em;color:var(--mute);margin:26px 0 8px;display:flex;align-items:center;gap:12px}
+.wk::after{content:"";flex:1;height:1px;background:var(--hair)}
+.wk:first-child{margin-top:0}
+.row2{display:grid;grid-template-columns:78px 1px minmax(0,1fr) auto;gap:0 20px;align-items:center;padding:16px 18px;border-radius:18px;transition:background .25s,box-shadow .25s;cursor:pointer;border:1px solid transparent}
+.row2:hover,.row2.sel{background:var(--card);box-shadow:0 18px 40px -30px rgba(7,18,42,.55);border-color:var(--hair)}
+.row2.past{opacity:.42}
+.row2 .dn{text-align:center}
+.row2 .dn b{display:block;font:600 46px/0.9 'Cormorant Garamond',serif;color:var(--ink)}
+.row2 .dn span{font:600 11px Cinzel,serif;letter-spacing:.14em;color:var(--gold)}
+.row2 .vl{height:52px;background:linear-gradient(180deg,transparent,var(--gold),transparent)}
+.row2 .tt{font:600 22px/1.2 'Cormorant Garamond',serif}
+.row2 .ss{font-size:13.5px;color:var(--mute);margin-top:2px}
+.row2 .tg{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.04em;padding:3px 9px;border-radius:999px;margin-left:8px;vertical-align:middle;font-family:Montserrat,sans-serif}
+.tg.hj{background:var(--flame);color:#fff}.tg.sp{background:linear-gradient(135deg,#f6b54d,#c5761a);color:#1a1205}.tg.eb{background:var(--navy);color:#fff}
+.row2 .hr{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.row2 .hr b{font:600 15px Montserrat,sans-serif;white-space:nowrap}
+.row2 .hr a{width:34px;height:34px;border-radius:50%;border:1px solid var(--hair);display:grid;place-items:center;color:var(--gold);text-decoration:none;font-weight:700;font-size:18px;line-height:1}
+.row2 .hr a:hover{background:var(--gold);color:#fff}
+@media(max-width:520px){.row2{grid-template-columns:58px 1px minmax(0,1fr);padding:14px 10px;gap:0 14px}.row2 .dn b{font-size:36px}.row2 .hr{grid-column:3;flex-direction:row;align-items:center;justify-content:space-between;margin-top:8px}}
+.pside{display:grid;gap:18px;position:sticky;top:90px}
+@media(max-width:940px){.pside{position:static}}
+.mcal{background:var(--card);border:1px solid var(--hair);border-radius:24px;padding:20px 18px 16px;box-shadow:0 30px 60px -44px rgba(7,18,42,.7)}
+.mcal-h{display:flex;justify-content:space-between;align-items:baseline;margin:0 4px 10px}
+.mcal-h b{font:600 24px 'Cormorant Garamond',serif;text-transform:capitalize}.mcal-h span{font-size:12px;color:var(--mute)}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px}
+.cal .wd{font:600 11px Cinzel,serif;color:var(--mute);text-align:center;padding:6px 0 8px;letter-spacing:.08em}
+.cal button{aspect-ratio:1/1;border:0;background:transparent;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-weight:600;font-size:14px;padding:0;transition:background .2s}
+.cal button:hover{background:var(--goldsoft)}
+.cal button.out{visibility:hidden}
+.cal button.past{color:var(--mute);opacity:.6}
+.cal button.today{box-shadow:inset 0 0 0 1px var(--gold)}
+.cal button[aria-pressed=true]{background:var(--navy);color:#fff;opacity:1}
+.cal .dots{display:flex;gap:2px;height:5px}.cal .dots i{width:5px;height:5px;border-radius:50%;background:var(--gold)}.cal .dots i.eb{background:#4a6fb0}.cal .dots i.sp{background:var(--flame)}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--mute);margin:12px 4px 0}.legend i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--gold);margin-right:5px}.legend i.eb{background:#4a6fb0}.legend i.sp{background:var(--flame)}
+.feat{position:relative;overflow:hidden;border-radius:24px;padding:24px;color:#fff;background:radial-gradient(120% 90% at 100% 0%,rgba(242,167,64,.35),transparent 55%),linear-gradient(160deg,#1d3d74,#07122a);border:1px solid rgba(242,167,64,.4);margin-bottom:14px}
+.feat .fl{font:600 11px Cinzel,serif;letter-spacing:.14em;color:#f2a740}
+.feat .fd{display:flex;align-items:baseline;gap:10px;margin:10px 0 4px}
+.feat .fd b{font:600 58px/0.9 'Cormorant Garamond',serif;color:#f8cf86}
+.feat .fd span{font:600 13px Cinzel,serif;letter-spacing:.1em;text-transform:uppercase;color:#dbe3f0}
+.feat h3{font:600 26px/1.15 'Cormorant Garamond',serif;margin:6px 0 8px}
+.feat p{margin:0 0 14px;color:#c3cee2;font-size:14px}
+.feat a{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:13.5px;color:#1a1205;background:#f2a740;border-radius:999px;padding:9px 16px;text-decoration:none}
+
+.live2{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,5vw,60px);align-items:center}
+@media(max-width:900px){.live2{grid-template-columns:minmax(0,1fr)}}
+.screen{aspect-ratio:16/9;border-radius:24px;position:relative;overflow:hidden;background:radial-gradient(70% 90% at 50% 40%,#24467f,#07122a);border:1px solid rgba(255,255,255,.12);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;box-shadow:0 40px 80px -40px rgba(0,0,0,.8)}
+.screen img{width:clamp(80px,14vw,120px);opacity:.95}
+.screen .st{position:absolute;top:16px;left:16px}
+.screen .off{display:inline-flex;gap:6px;align-items:center;background:rgba(255,255,255,.1);color:#dbe3f0;font-weight:700;font-size:13px;padding:5px 12px;border-radius:999px}
+.screen h3{font:600 italic clamp(22px,3vw,30px)/1.2 "Cormorant Garamond",serif;margin:14px 0 4px;color:#fff}
+.screen p{margin:0;color:#b5c2d8;font-size:14px}
+.screen .play{width:64px;height:64px;border-radius:50%;background:#f2a740;display:grid;place-items:center;margin-top:14px;box-shadow:0 0 0 10px rgba(242,167,64,.18)}
+.btn[aria-disabled=true]{opacity:.5;pointer-events:none}
+.offer{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,64px);align-items:center}
+@media(max-width:900px){.offer{grid-template-columns:minmax(0,1fr)}}
+.verse{margin:18px 0 0;font:500 italic clamp(22px,2.6vw,28px)/1.35 "Cormorant Garamond",serif;border-left:3px solid var(--gold);padding-left:18px}
+.verse cite{display:block;font:700 14px Montserrat,sans-serif;color:var(--gold);font-style:normal;margin-top:8px}
+.steps{margin:22px 0 0;padding-left:20px}.steps li{padding:5px 0}
+.pixcard{background:linear-gradient(160deg,#1d3d74,#0b1a3b);color:#fff;border-radius:28px;padding:clamp(22px,3vw,32px);text-align:center;box-shadow:0 40px 70px -40px rgba(7,18,42,.9);position:relative;overflow:hidden}
+.pixcard::before{content:"";position:absolute;inset:auto -60px -60px auto;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(242,167,64,.35),transparent 70%)}
+.pixcard .lbl{font-size:13px;font-weight:700;color:#f2a740}
+.pixcard .qr{background:#fff;border-radius:18px;padding:12px;width:min(230px,70%);margin:14px auto}
+.pixcard .qr img{display:block;width:100%;image-rendering:pixelated}
+.pixcard .key{font:700 clamp(20px,2.6vw,26px) Cinzel,serif;letter-spacing:.02em;margin:6px 0 2px}
+.pixcard .fav{font-size:13.5px;color:#b5c2d8}
+.pixcard .btns{justify-content:center;margin-top:18px}
+.pastgrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,5vw,64px);align-items:start}
+@media(max-width:900px){.pastgrid{grid-template-columns:minmax(0,1fr)}}
+.ptypes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:26px 0 8px}
+@media(max-width:520px){.ptypes{grid-template-columns:minmax(0,1fr)}}
+.ptypes div{border:1px solid var(--hair);border-radius:16px;padding:14px 16px;background:var(--card)}
+.ptypes b{display:block;font:600 19px 'Cormorant Garamond',serif}.ptypes span{font-size:13.5px;color:var(--mute)}
+.pform{border:1px solid var(--hair)}
+.ftitle{font:600 28px 'Cormorant Garamond',serif;margin:0 0 16px}
+.pick{display:flex;flex-wrap:wrap;gap:6px}
+.pick button{border:1px solid var(--line);background:var(--bg);border-radius:999px;min-height:42px;padding:0 14px;font-weight:600;font-size:14px}
+.pick button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+/* história */
+.hist{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,64px);align-items:start}
+@media(max-width:860px){.hist{grid-template-columns:minmax(0,1fr)}}
+.pfig{margin:0;position:relative;border-radius:24px;overflow:hidden;background:var(--navy);box-shadow:0 30px 60px -40px rgba(7,18,42,.8)}
+.pfig img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.pfig figcaption{position:absolute;left:0;right:0;bottom:0;padding:60px 24px 20px;background:linear-gradient(transparent,rgba(7,18,42,.95));color:#fff}
+.pfig figcaption b{display:block;font:700 26px Cinzel,serif}.pfig figcaption span{color:#f2a740;font-weight:600;font-size:14px}
+.badge{position:absolute;top:16px;right:16px;background:linear-gradient(160deg,#f6b54d,#c5761a);color:#1a1205;border-radius:18px;padding:10px 16px;text-align:center}
+.badge b{display:block;font:700 36px/1 Cinzel,serif}.badge span{font-size:12px;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:26px 0}
+.stats div{border-top:2px solid var(--gold);padding-top:10px}
+.stats b{display:block;font:700 clamp(28px,4vw,40px)/1 Cinzel,serif;color:var(--gold)}
+.stats span{font-size:13px;color:var(--mute)}
+.tl{list-style:none;margin:10px 0 0;padding:0;border-left:2px solid var(--gold)}
+.tl li{position:relative;padding:0 0 18px 22px}
+.tl li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--flame);box-shadow:0 0 0 3px var(--bg)}
+.tl b{display:block;color:var(--gold);font-family:Cinzel,serif}
+.leaders{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;margin-top:26px}
+.leader{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;display:flex;gap:12px;align-items:center}
+.leader i{flex:none;width:44px;height:44px;border-radius:50%;background:var(--navy);color:#f2a740;display:grid;place-items:center;font:700 16px Cinzel,serif;font-style:normal}
+.leader b{display:block;font-size:15.5px}.leader span{color:var(--mute);font-size:13px}
+/* visite */
+.visit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,60px);align-items:center}
+@media(max-width:860px){.visit{grid-template-columns:minmax(0,1fr)}}
+.map{border-radius:24px;overflow:hidden;background:linear-gradient(160deg,#1d3d74,#0b1a3b);min-height:300px;position:relative}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.addr{font:600 italic 26px/1.3 "Cormorant Garamond",serif;margin:16px 0 22px}
+footer{background:#050d20;color:#a3b2cc;font-size:14px;padding:50px max(5vw,16px) 30px}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:28px}
+footer h4{color:#f2a740;font:700 15px Cinzel,serif;margin:0 0 10px}
+footer p{margin:0}
+footer .copy{grid-column:1/-1;border-top:1px solid #1e3157;padding-top:18px;font-size:12.5px}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}
+.reveal.in{opacity:1;transform:none}
+.reveal.in .row2,.reveal.in .min,.reveal.in .tcard,.reveal.in .wday,.reveal.in .ptypes>div{animation:up .6s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i,0)*55ms)}
+@keyframes up{from{opacity:0;transform:translateY(18px)}}
+@media(prefers-reduced-motion:reduce){.mtrack{animation:none}.reveal.in .row2,.reveal.in .min,.reveal.in .wday{animation:none}}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.bokeh i,.live::before{animation:none}}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%) translateY(100px);background:var(--navy);color:#fff;padding:12px 18px;border-radius:12px;font-weight:600;transition:transform .3s;z-index:50}
+.toast.show{transform:translateX(-50%)}
+.inst{margin-left:auto;background:rgba(242,167,64,.15);color:#f8cf86;border:1px solid rgba(242,167,64,.5);border-radius:999px;min-height:40px;padding:0 14px;font-weight:700;font-size:13px}
+.inst+.burger{margin-left:8px}
+@media(min-width:1261px){.inst{margin-left:14px;order:3}}
+.links a{white-space:nowrap}.inst{white-space:nowrap}
+@media(max-width:600px){.bname{font-size:14.5px;letter-spacing:.04em}.brand img{width:36px}.inst{font-size:12px;padding:0 11px;min-height:38px}}
+.iosm{position:fixed;inset:0;z-index:80;background:rgba(5,12,30,.7);display:grid;place-items:end center;padding:16px}
+.iosm[hidden]{display:none}
+.iosb{background:var(--card);color:var(--ink);border-radius:24px;padding:24px;max-width:420px;width:100%;text-align:center}
+.iosb img{width:72px;border-radius:18px}
+.iosb h3{font:600 26px 'Cormorant Garamond',serif;margin:10px 0}
+.iosb ol{text-align:left;margin:0 0 18px;padding-left:22px;line-height:1.9}
+/* ajustes finais de celular */
+@media(max-width:600px){
+.pfilt{flex-wrap:nowrap;overflow-x:auto}.pfilt button{flex:none;margin-right:12px}.atool .aright{width:100%}.mnav{width:100%;justify-content:space-between}
+.hero .pre{letter-spacing:.06em;font-size:11px}
+.tgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.tcard{padding:14px 10px}.tcard .h{font-size:28px}.tcard p{font-size:11.5px;line-height:1.35}.tcard .d{font-size:11px}
+.min{min-height:0;padding:60px 14px 16px;justify-content:flex-start}.min svg{top:16px;left:14px;width:30px;height:30px}.min b{font-size:16px;line-height:1.2}.min span{font-size:12px;line-height:1.35}
+}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<div class="prog-bar" id="pbar"></div><a class="totop" id="totop" href="#inicio" aria-label="Voltar ao topo">↑</a>
+<nav id="nav"><div class="in">
+  <a class="brand" href="#inicio"><img src="logo.png" alt=""><span class="bname">IEAD <i>Maravilhas</i></span></a>
+  <button class="inst" id="inst" type="button" hidden>Instalar app</button>
+  <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false">☰</button>
+  <div class="links" id="links"><a href="#programacao">Agenda</a><a href="#aovivo">Ao vivo</a><a href="#devocionais">Devocionais</a><a href="#escalas">Escalas</a><a href="#ministerios">Servir</a><a href="#pastoral">Pastoral</a><a href="#historia">História</a><a href="#ofertas">Ofertas</a><a class="cta" href="#cadastro">Cadastre-se</a></div>
+</div></nav>
+
+<header class="hero" id="inicio">
+  <div class="glow" id="glow"></div><div class="rays"></div><div class="bokeh" id="bokeh"></div>
+  <div class="wrap hgrid band" style="padding-block:40px 110px">
+    <div>
+      <img class="crest" src="logo.png" alt="Brasão da Assembleia de Deus das Maravilhas, Santo André">
+      <p class="pre">Assembleia de Deus · Ministério das Maravilhas</p>
+      <h1>Um lugar para <em class="rot" id="rot">pertencer</em></h1>
+      <p class="lead">Há 24 anos, em Santo André, somos uma família de fé que adora a Deus, ensina a Palavra e cuida de pessoas. Você é bem-vindo aqui.</p>
+      <div class="btns"><a class="btn gold" href="#visite">Planeje sua visita</a><a class="btn ghost" href="#escalas">Escalas do mês</a></div>
+    </div>
+    <div class="count" id="count" aria-live="polite"><p class="k">Carregando…</p></div>
+  </div>
+  <a class="scrollcue" href="#horarios">Role para descobrir ↓</a>
+</header>
+
+<div class="marq" aria-hidden="true"><div class="mtrack"><span>Adoração</span><i>✦</i><span>Palavra</span><i>✦</i><span>Comunhão</span><i>✦</i><span>Família</span><i>✦</i><span>Missão</span><i>✦</i><span>Serviço</span><i>✦</i><span>Adoração</span><i>✦</i><span>Palavra</span><i>✦</i><span>Comunhão</span><i>✦</i><span>Família</span><i>✦</i><span>Missão</span><i>✦</i><span>Serviço</span><i>✦</i></div></div>
+<section class="times" id="horarios"><div class="tgrid">
+  <div class="tcard"><div class="d">Domingo</div><div class="h">18h30</div><p>Culto de celebração</p></div>
+  <div class="tcard"><div class="d">Quarta-feira</div><div class="h">20h</div><p>Culto de ensino, oração e Palavra</p></div>
+  <div class="tcard"><div class="d">Segunda-feira</div><div class="h">19h30</div><p>Escola Bíblica e oração</p></div>
+</div></section>
+
+<main>
+<section class="band prog" id="programacao"><div class="wrap reveal">
+  <div class="sh"><div><p class="kick">Agenda</p><h2>O que vem <em>por aí</em></h2><p class="sub">Cultos, Escola Bíblica e eventos especiais da nossa igreja. Salve na sua agenda com um toque.</p></div><div class="nextup" id="nextup"></div></div>
+  <div class="ahero">
+    <div class="afeat" id="afeat"></div>
+    <aside class="anext"><div class="anh"><b>Próximos dias</b><span>Toque no ＋ para salvar</span></div><div id="anext"></div></div>
+  </div>
+  <div class="amonth"><h3>Programação do mês</h3></div>
+  <div class="atool">
+    <div class="pfilt" id="pfilt" role="group" aria-label="Filtrar agenda"></div>
+    <div class="aright"><div class="mnav"><button type="button" id="calPrev" aria-label="Mês anterior">‹</button><span id="calLbl"></span><button type="button" id="calNext" aria-label="Próximo mês">›</button></div>
+    <div class="seg aview" id="aview" role="group" aria-label="Formato"><button type="button" data-v="lista" aria-pressed="true">Lista</button><button type="button" data-v="cal" aria-pressed="false">Calendário</button></div></div>
+  </div>
+  <div id="agenda"></div>
+</div></section>
+
+<section class="band dark" id="aovivo"><div class="wrap live2 reveal">
+  <div class="screen" id="screen"></div>
+  <div><p class="kick">Transmissão ao vivo</p><h2>Assista de <em>onde estiver</em></h2><p class="sub">Nossos cultos são transmitidos ao vivo. Não pôde vir? Participe com a gente pela internet.</p><div class="btns" id="liveBtns" style="margin-top:24px"></div><p class="small" style="color:#9fb0cc">Domingo 18h30 · Quarta 20h</p></div>
+</div></section>
+
+<section class="band alt" id="palavra" style="padding-bottom:0"><div class="wrap reveal">
+  <p class="kick" id="wdate">Palavra do Dia</p>
+  <div class="word" id="word"></div>
+</div></section>
+
+<section class="band alt" id="devocionais" style="padding-top:clamp(40px,5vw,70px)"><div class="wrap reveal">
+  <div class="sh"><div><p class="kick">Devocionais</p><h2>Um tempo diário <em>com Deus</em></h2><p class="sub">Para eles e para elas, um texto novo a cada manhã.</p></div></div>
+  <div class="dtabs" role="group" aria-label="Escolher devocional"><button class="dtab" type="button" data-k="mulheres" aria-pressed="true">Mulheres</button><button class="dtab" type="button" data-k="homens" aria-pressed="false">Homens</button></div>
+  <div id="dev"></div>
+</div></section>
+
+<section class="band esc-sec" id="escalas"><div class="wrap reveal">
+  <div class="sh"><div><p class="kick">Para quem serve</p><h2>Escalas <em>do mês</em></h2><p class="sub">Quem serve em cada culto. Digite seu nome para ver os seus dias.</p></div><div class="months" id="months" role="group" aria-label="Escolher mês"></div></div>
+  <div id="draftbar"></div>
+  <div class="me"><label for="q">Minhas escalas: digite seu nome</label>
+    <div class="row"><input id="q" type="search" autocomplete="off" placeholder="Ex.: Giorgia"><button class="chip" type="button" id="remember">Lembrar meu nome</button></div>
+    <div class="found mine" id="found"></div></div>
+  <div class="bar">
+    <div class="seg" role="group" aria-label="Modo de ver"><button type="button" id="vCulto" aria-pressed="true">Culto a culto</button><button type="button" id="vMin" aria-pressed="false">Mês inteiro</button></div>
+    <span class="hint" id="vhint">Deslize as datas e toque em um culto</span>
+  </div>
+  <div class="filters" id="filters" role="group" aria-label="Filtrar ministério"></div>
+  <div id="view"></div>
+</div></section>
+
+<section class="band dark" id="ministerios"><div class="wrap reveal">
+  <div class="sh"><div><p class="kick">Ministérios</p><h2>Há um lugar para <em>você servir</em></h2><p class="sub">Cada membro é parte do corpo. Toque em um ministério para conhecer e se inscrever.</p></div></div>
+  <div class="mgrid" id="mgrid"></div>
+</div></section>
+
+<section class="band" id="pastoral"><div class="wrap pastgrid reveal">
+  <div>
+    <p class="kick">Cuidado pastoral</p><h2>Converse com <em>um pastor</em></h2>
+    <p class="sub">Ninguém precisa caminhar sozinho. Nossos pastores estão disponíveis para ouvir, orientar e orar com você, com sigilo e cuidado.</p>
+    <div class="ptypes">
+      <div><b>Aconselhamento</b><span>Família, casamento, decisões e momentos difíceis</span></div>
+      <div><b>Oração e visita</b><span>Em casa, no hospital ou onde você precisar</span></div>
+      <div><b>Noivos e casamento</b><span>Preparação e celebração da cerimônia</span></div>
+      <div><b>Batismo e membresia</b><span>Primeiros passos para fazer parte da igreja</span></div>
+      <div><b>Apresentação de crianças</b><span>Consagre seu filho ao Senhor</span></div>
+      <div><b>Orientação espiritual</b><span>Dúvidas sobre a fé e a vida cristã</span></div>
+    </div>
+    <p class="small">Atendimento com hora marcada. Depois do pedido, a secretaria confirma o dia e o horário com você. Tudo o que você contar fica em sigilo.</p>
+  </div>
+  <form class="form pform" id="pform" novalidate>
+    <h3 class="ftitle">Agendar conversa</h3>
+    <div class="fgrid">
+      <div class="field full"><label for="p_nome">Nome <span class="req">*</span></label><input id="p_nome" autocomplete="name"></div>
+      <div class="field"><label for="p_whats">WhatsApp <span class="req">*</span></label><input id="p_whats" type="tel" inputmode="tel" placeholder="(11) 90000-0000"></div>
+      <div class="field"><label for="p_tipo">Assunto <span class="req">*</span></label><select id="p_tipo"><option value="">Selecione</option><option>Aconselhamento</option><option>Oração e visita</option><option>Noivos e casamento</option><option>Batismo e membresia</option><option>Apresentação de criança</option><option>Orientação espiritual</option><option>Outro</option></select></div>
+      <div class="field full"><label>Com quem você prefere conversar?</label><div class="pick" id="p_pastor" role="group" aria-label="Pastor"><button type="button" aria-pressed="true">Qualquer pastor</button><button type="button" aria-pressed="false">Pr. Mazzei</button><button type="button" aria-pressed="false">Pra. Marilene</button><button type="button" aria-pressed="false">Pr. Marcos Vinícius</button><button type="button" aria-pressed="false">Pra. Aline Mazzei</button></div></div>
+      <div class="field"><label for="p_dia">Melhor dia</label><select id="p_dia"><option value="">Tanto faz</option><option>Segunda</option><option>Terça</option><option>Quarta</option><option>Quinta</option><option>Sexta</option><option>Sábado</option><option>Domingo</option></select></div>
+      <div class="field"><label for="p_per">Melhor período</label><select id="p_per"><option value="">Tanto faz</option><option>Manhã</option><option>Tarde</option><option>Noite</option></select></div>
+      <div class="field full"><label for="p_msg">Quer adiantar algo? (opcional)</label><textarea id="p_msg" placeholder="Escreva só o que se sentir à vontade."></textarea></div>
+    </div>
+    <p class="err" id="perr" role="alert"></p>
+    <button class="btn gold" type="submit" style="width:100%">Pedir agendamento</button>
+  </form>
+</div></section>
+
+<section class="band" id="historia"><div class="wrap hist reveal">
+  <figure class="pfig"><img src="mazzei.jpg" alt="Pr. Mazzei, pastor presidente, ministrando com microfone"><div class="badge"><b>24</b><span>anos</span></div><figcaption><b>Pr. Mazzei</b><span>Pastor Presidente</span></figcaption></figure>
+  <div>
+    <p class="kick">Nossa história</p><h2>24 anos de <em>fidelidade</em></h2>
+    <p class="sub" style="color:var(--ink)">A IEAD Maravilhas — Assembleia de Deus Ministério das Maravilhas — nasceu em Santo André há 24 anos, com o propósito de anunciar o Evangelho e cuidar de pessoas como família. Sob a liderança do <b>Pr. Mazzei</b>, pastor presidente, a igreja cresceu em comunhão, oração e serviço.</p>
+    <div class="stats"><div><b data-n="24">24</b><span>anos de história</span></div><div><b data-n="10">10</b><span>lugares para servir</span></div><div><b data-n="3">3</b><span>cultos por semana</span></div></div>
+    <ul class="tl">
+      <li><b>2002</b>Fundação da igreja em Santo André, sob a liderança do Pr. Mazzei.</li>
+      <li><b>Ao longo dos anos</b>Os ministérios se estruturam: louvor, recepção, mídia, oficiais, jovens, mulheres e escola bíblica.</li>
+      <li><b>Dezembro de 2026</b>Celebração dos 24 anos, nos dias 05 e 06 de dezembro.</li>
+    </ul>
+    <div class="leaders">
+      <div class="leader"><i>M</i><div><b>Pr. Mazzei</b><span>Pastor Presidente</span></div></div>
+      <div class="leader"><i>M</i><div><b>Pra. Marilene</b><span>Vice-Presidente</span></div></div>
+      <div class="leader"><i>MV</i><div><b>Pr. Marcos Vinícius</b><span>Pastor Auxiliar e Administrativo</span></div></div>
+      <div class="leader"><i>A</i><div><b>Pra. Aline Mazzei</b><span>Pastora Auxiliar</span></div></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="ofertas"><div class="wrap offer reveal">
+  <div><p class="kick">Dízimos e ofertas</p><h2>Semear com <em>alegria</em></h2>
+    <blockquote class="verse">Cada um dê conforme decidiu no coração, não com tristeza nem por obrigação, porque Deus ama quem dá com alegria.<cite>2 Coríntios 9:7</cite></blockquote>
+    <p class="sub">Sua oferta sustenta a obra de Deus: o cuidado com as famílias, a evangelização, os ministérios e a manutenção da nossa casa.</p>
+    <ol class="steps"><li>Abra o app do seu banco e escolha <b>Pix</b></li><li>Escaneie o QR Code ou use <b>Pix Copia e Cola</b></li><li>Digite o valor, confira o favorecido e confirme</li></ol>
+  </div>
+  <div class="pixcard" id="pixcard"></div>
+</div></section>
+
+<section class="band dark" id="cadastro"><div class="wrap reg reveal">
+  <div class="regside">
+    <p class="kick">Cadastro</p><h2>Faça parte <em>da família</em></h2>
+    <p class="sub">Visitante, membro, quer ser membro ou servir em um ministério? Preencha em 1 minuto. A secretaria recebe sua ficha e entra em contato.</p>
+    <ul><li><b>1</b><span>Escolha o tipo de cadastro</span></li><li><b>2</b><span>Preencha seus dados</span></li><li><b>3</b><span>Toque em Enviar: a ficha sai pronta no WhatsApp da secretaria</span></li></ul>
+  </div>
+  <form class="form" id="form" novalidate>
+    <div class="types" role="group" aria-label="Tipo de cadastro">
+      <button type="button" data-t="Visitante" aria-pressed="true">Visitante<span>primeira vez ou de passagem</span></button>
+      <button type="button" data-t="Membro" aria-pressed="false">Membro<span>atualizar meus dados</span></button>
+      <button type="button" data-t="Quero ser membro" aria-pressed="false">Quero ser membro<span>batismo ou transferência</span></button>
+      <button type="button" data-t="Quero servir" aria-pressed="false">Quero servir<span>ministérios e voluntariado</span></button>
+    </div>
+    <div class="fgrid" id="fields"></div>
+    <label class="consent"><input type="checkbox" id="lgpd"> Autorizo a IEAD Maravilhas a usar estes dados só para contato e cuidado pastoral, conforme a LGPD.</label>
+    <p class="err" id="ferr" role="alert"></p>
+    <button class="btn gold" type="submit" style="width:100%">Enviar cadastro</button>
+  </form>
+</div></section>
+
+<section class="band alt" id="visite"><div class="wrap visit reveal">
+  <div>
+    <p class="kick">Visite-nos</p><h2>Será uma alegria <em>receber você</em></h2>
+    <p class="addr" id="addr">R. Igarapava, 90 – Vila Valparaíso, Santo André – SP</p>
+    <div class="btns"><a class="btn navy" id="maplink" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=R.+Igarapava,+90+-+Vila+Valpara%C3%ADso,+Santo+Andr%C3%A9+-+SP">Como chegar</a><a class="btn gold" href="#cadastro">Avise que você vem</a></div>
+    <p class="small">Domingo 18h30 · Quarta 20h · Segunda 19h30. Nossa equipe de recepção estará na porta para te receber.</p>
+  </div>
+  <div class="map" aria-hidden="true"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><g stroke="rgba(255,255,255,.12)" stroke-width="10" fill="none"><path d="M-20 80 C 100 60 200 120 420 90"/><path d="M-20 210 C 120 230 260 170 420 220"/><path d="M90 -20 C 110 100 70 200 120 320"/><path d="M290 -20 C 260 120 320 200 280 320"/></g><g stroke="rgba(255,255,255,.06)" stroke-width="4" fill="none"><path d="M-20 140 H420"/><path d="M200 -20 V320"/><path d="M-20 30 L420 280"/></g><circle cx="200" cy="150" r="46" fill="rgba(242,167,64,.18)"/><circle cx="200" cy="150" r="26" fill="rgba(242,167,64,.3)"/><path d="M200 112c-15 0-26 11-26 25 0 19 26 43 26 43s26-24 26-43c0-14-11-25-26-25z" fill="#f2a740"/><circle cx="200" cy="137" r="9" fill="#0b1a3b"/></svg></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><img src="logo.png" alt="" style="width:70px"><p style="margin-top:10px">Assembleia de Deus das Maravilhas<br>Santo André · SP</p></div>
+  <div><h4>Cultos</h4><p>Domingo · 18h30<br>Quarta · 20h<br>Segunda · 19h30 (Escola Bíblica)</p></div>
+  <div><h4>Endereço</h4><p>R. Igarapava, 90<br>Vila Valparaíso, Santo André – SP<br>ieadasmaravilhas@gmail.com</p></div>
+  <div><h4>Acesso rápido</h4><p class="flinks"><a href="#programacao">Agenda</a><a href="#aovivo">Ao vivo</a><a href="#devocionais">Devocionais</a><a href="#escalas">Escalas</a><a href="#pastoral">Agenda pastoral</a><a href="#ofertas">Dízimos e ofertas</a><a href="#cadastro">Cadastro</a></p></div>
+  <p class="copy">© 2026 IEAD Maravilhas · Assembleia de Deus Ministério das Maravilhas · CNPJ 05.878.767/0001-31 · Pr. Mazzei, Pastor Presidente</p>
+</div></footer>
+<div class="toast" id="toast" role="status"></div>
+<div class="iosm" id="iosm" hidden><div class="iosb"><img src="icon-192.png" alt=""><h3>Instale o app IEAD Maravilhas</h3><ol><li>Toque em <b>Compartilhar</b> <span aria-hidden="true">⬆︎</span> na barra do Safari</li><li>Escolha <b>Adicionar à Tela de Início</b></li><li>Toque em <b>Adicionar</b></li></ol><button class="btn gold" type="button" id="iosx">Entendi</button></div></div>
+
+<script>
+{
+const W=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
+const MES=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const bold=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>');
+const $=id=>document.getElementById(id);
+const dt=s=>new Date(s+'T12:00:00');
+const ddmm=s=>s.slice(8,10)+'/'+s.slice(5,7);
+const longd=s=>{const d=dt(s);return W[d.getDay()]+', '+d.getDate()+' de '+MES[d.getMonth()]};
+const pad=n=>String(n).padStart(2,'0');
+const now=new Date();const today=now.getFullYear()+'-'+pad(now.getMonth()+1)+'-'+pad(now.getDate());
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){}}};
+const toast=m=>{const t=$('toast');t.textContent=m;t.classList.add('show');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('show'),2400)};
+const copy=async txt=>{try{await navigator.clipboard.writeText(txt);toast('Copiado!')}catch(e){toast('Não foi possível copiar')}};
+const startOf=c=>{const m=/(\d{1,2})h(\d{2})?/.exec(c.hora||'');return new Date(c.data+'T'+pad(m?+m[1]:19)+':'+(m&&m[2]?m[2]:'00')+':00')};
+let serveIn='',E=null,C=null,cur=null,mode='culto',filt='todos',devK='mulheres',devI=0,showDraft=location.hash==='#rascunho',tipo='Visitante';
+
+/* luzes da abertura */
+$('bokeh').innerHTML=Array.from({length:22},(_,i)=>{const s=8+((i*37)%30);return `<i style="left:${(i*53)%100}%;top:${(i*29)%90}%;width:${s}px;height:${s}px;opacity:${.25+((i*13)%50)/100};--d:${4+(i%5)}s;animation-delay:-${i%4}s"></i>`}).join('');
+
+/* menu */
+const nav=$('nav');const onScroll=()=>nav.classList.toggle('solid',scrollY>40);addEventListener('scroll',onScroll,{passive:true});onScroll();
+$('burger').onclick=()=>{const o=$('links').classList.toggle('open');$('burger').setAttribute('aria-expanded',o)};
+$('links').addEventListener('click',e=>{if(e.target.tagName==='A'){$('links').classList.remove('open');$('burger').setAttribute('aria-expanded',false)}});
+
+/* ministérios */
+const ICON={louvor:'<path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>',recepcao:'<path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>',midia:'<rect x="2" y="6" width="14" height="12" rx="2"/><path d="m16 10 6-3v10l-6-3"/>',oficiais:'<path d="M12 2 4 6v6c0 5 3.5 8.5 8 10 4.5-1.5 8-5 8-10V6z"/>',jovens:'<path d="M12 2c2 3 3 4 1 7 3-1 4-3 3-5 3 3 3 8-1 10H9c-4-2-4-7-1-10-1 2 0 4 3 5-2-3-1-4 1-7z"/>',mulheres:'<path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-3 4.5 4.5 0 0 1 8 3c0 6-8 11-8 11z"/>',ebd:'<path d="M2 4h7a3 3 0 0 1 3 3v14a2 2 0 0 0-2-2H2zM22 4h-7a3 3 0 0 0-3 3v14a2 2 0 0 1 2-2h8z"/>',kids:'<circle cx="12" cy="8" r="4"/><path d="M6 21v-1a6 6 0 0 1 12 0v1"/><path d="M9 7.5h.01M15 7.5h.01"/>',volunt:'<path d="M7 11V7a2 2 0 0 1 4 0v4M11 10V5a2 2 0 0 1 4 0v6M15 10a2 2 0 0 1 4 0v4a7 7 0 0 1-7 7h-1a7 7 0 0 1-6-3l-2-4a2 2 0 0 1 3-2l2 2"/>',social:'<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M12 20v-5"/><path d="M9.5 13.5a2.5 2.5 0 0 1 5 0c0 2-2.5 3.5-2.5 3.5s-2.5-1.5-2.5-3.5z"/>'};
+const MIN=[['louvor','Louvor','Adoração que conduz ao trono','Ministros, cantores e músicos que preparam o ambiente de adoração em cada culto.'],['recepcao','Recepção','O primeiro sorriso da casa','Acolhe cada pessoa que chega, orienta visitantes e cuida para que todos se sintam em família.'],['midia','Mídia & Projeção','Levando a mensagem mais longe','Câmeras, stories, transmissões ao vivo e Data Show, para que a Palavra alcance quem está longe.'],['oficiais','Oficiais','Altar, intercessão e portaria','Diáconos, presbíteros e missionárias que servem no altar, na intercessão e na portaria.'],['jovens','Jovens','Uma geração em chamas','Encontros, retiros como o Forja e discipulado para uma juventude firme em Cristo.'],['mulheres','Mulheres','Mulheres que vivem em Cristo','Encontros quinzenais, devocional diário e cuidado entre irmãs.'],['ebd','Escola Bíblica','Toda segunda, 19h30','Às segundas-feiras, estudo bíblico e oração para crescer no conhecimento de Deus. Aberta a membros e visitantes.'],['kids','Kids','Ensinando o caminho desde cedo','Cuidado e ensino bíblico para as crianças durante os cultos, com professores e auxiliares preparados.'],['volunt','Voluntários','Mãos que servem','Apoio em eventos, limpeza, cozinha, organização e tudo o que faz a casa funcionar. Todo dom tem lugar.'],['social','Obra Social','Amor que alcança a cidade','Ações de cuidado com famílias em necessidade: arrecadações, cestas básicas, visitas e campanhas.']];
+$('mgrid').innerHTML=MIN.map(([k,n,s,m])=>`<button class="min" type="button" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${ICON[k]}</svg><b>${n}</b><span>${s}</span><div class="more">${m}<br><a class="serve" href="#cadastro" data-serve="${n}">Quero servir aqui →</a></div></button>`).join('');
+$('mgrid').addEventListener('click',e=>{const a=e.target.closest('[data-serve]');if(a){serveIn=a.dataset.serve;tipo='Quero servir';renderForm();return}const b=e.target.closest('.min');if(b)b.setAttribute('aria-expanded',b.getAttribute('aria-expanded')!=='true')});
+
+/* conteúdo */
+const latest=list=>{const s=list.slice().sort((a,b)=>b.data.localeCompare(a.data));return s.find(x=>x.data<=today)||s[s.length-1]};
+function renderWord(){
+  const w=C&&C.palavra.length?latest(C.palavra):null;if(!w){$('word').innerHTML='<p>Em breve.</p>';return}
+  $('wdate').textContent='Palavra do Dia · '+longd(w.data);
+  const txt='*Palavra do Dia*\n\n"'+w.texto+'"\n'+w.ref+'\n\n'+w.reflexao;
+  $('word').innerHTML=`<div><blockquote>${esc(w.texto)}</blockquote><cite>${esc(w.ref)}</cite></div><div><p class="r">${bold(w.reflexao)}</p><div class="tools"><button class="chip" type="button" id="wcopy">Copiar</button><a class="chip" href="https://wa.me/?text=${encodeURIComponent(txt)}" target="_blank" rel="noopener">Enviar no WhatsApp</a></div>${C.nota?`<p class="small">${esc(C.nota)}</p>`:''}</div>`;
+  $('wcopy').onclick=()=>copy(txt);
+}
+/* agenda */
+let calY=now.getFullYear(),calM=now.getMonth(),pf='todos',av='lista',calSel=null;
+if(now.getDate()>=28){calM++;if(calM>11){calM=0;calY++}}
+const ymd=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+function itemsOn(ds){
+  const d=dt(ds),w=d.getDay(),out=[];
+  const m=E&&E.meses.concat(showDraft&&E.rascunho?[E.rascunho]:[]).find(x=>x.id===ds.slice(0,7));
+  const cs=m?m.cultos.filter(c=>c.data===ds):[];
+  cs.forEach(c=>out.push({k:c.destaque?'sp':'cu',h:c.hora,t:c.titulo,s:c.sub||'',c}));
+  if(!m){if(w===0)out.push({k:'cu',h:'18h30',t:'Culto de celebração',s:'',c:{data:ds,hora:'18h30',titulo:'Culto de celebração'}});if(w===3)out.push({k:'cu',h:'20h',t:'Culto de ensino e oração',s:'',c:{data:ds,hora:'20h',titulo:'Culto de ensino e oração'}})}
+  if(w===1)out.push({k:'eb',h:'19h30',t:'Escola Bíblica',s:'Estudo da Palavra e oração',c:{data:ds,hora:'19h30',titulo:'Escola Bíblica'}});
+  if(!cs.length)(C&&C.eventos||[]).filter(e=>ds>=e.data&&ds<=(e.fim||e.data)).forEach(e=>out.push({k:'sp',h:'',t:e.titulo,s:e.texto,c:{data:ds,hora:'19h30',titulo:e.titulo}}));
+  return out;
+}
+const KL={cu:'Cultos',eb:'Escola Bíblica',sp:'Especiais'};
+const KC={cu:'#16305e',eb:'#2f7d6d',sp:'#c5761a'};
+const ART={sp:'radial-gradient(90% 70% at 80% 10%,rgba(255,214,150,.55),transparent 60%),radial-gradient(70% 60% at 0% 100%,rgba(226,69,43,.55),transparent 65%),linear-gradient(160deg,#c5761a,#5a2a0e)',cu:'radial-gradient(90% 70% at 85% 0%,rgba(242,167,64,.45),transparent 55%),radial-gradient(60% 60% at 0% 100%,rgba(59,109,179,.5),transparent 65%),linear-gradient(165deg,#1d3d74,#07122a)',eb:'radial-gradient(90% 70% at 80% 0%,rgba(248,207,134,.4),transparent 55%),radial-gradient(60% 60% at 0% 100%,rgba(47,125,109,.6),transparent 65%),linear-gradient(165deg,#1f5c55,#071a1d)'};
+function renderEvents(){renderPosters()}
+let featI=0,featT=null,featL=[];
+function upcoming(days){const t=new Date();t.setHours(12);const out=[];for(let i=0;i<days;i++){const ds=ymd(new Date(t.getTime()+i*864e5));itemsOn(ds).forEach(x=>out.push({...x,d:ds}))}return out.filter(x=>!x.h||+startOf(x.c)+2*3600e3>Date.now())}
+function renderPosters(){
+  if(!E)return;
+  const ev=(C&&C.eventos||[]).filter(e=>(e.fim||e.data)>=today).sort((a,b)=>a.data.localeCompare(b.data)).map(e=>({k:'sp',d:e.data,fim:e.fim,t:e.titulo,s:e.texto,h:'',c:{data:e.data,hora:'19h30',titulo:e.titulo}}));
+  const up=upcoming(40);
+  featL=ev.length?ev:up.filter(x=>x.k==='cu').slice(0,2);
+  if(!featL.length)featL=up.slice(0,1);
+  featI=Math.min(featI,featL.length-1);drawFeat();
+  clearInterval(featT);if(featL.length>1&&!matchMedia('(prefers-reduced-motion: reduce)').matches)featT=setInterval(()=>{featI=(featI+1)%featL.length;drawFeat()},7000);
+  const nx=up.slice(0,6);
+  $('anext').innerHTML=nx.map(x=>{const d=dt(x.d);return `<div class="nx2"><div class="dtile" style="--k:${KC[x.k]}"><b>${pad(d.getDate())}</b><span>${W[d.getDay()].slice(0,3).toUpperCase()}</span></div><div class="tx"><b>${esc(x.t)}</b><span>${x.d===today?'<span class="hj">Hoje</span> · ':''}${x.h?esc(x.h):'Evento especial'}</span></div><a class="plus" href="${gcal(x.c)}" target="_blank" rel="noopener" aria-label="Salvar ${esc(x.t)} na agenda">＋</a></div>`}).join('')||'<p class="sub">Sem atividades nos próximos dias.</p>';
+}
+function drawFeat(){
+  const x=featL[featI];if(!x){$('afeat').innerHTML='';return}const d=dt(x.d);
+  $('afeat').innerHTML=`<div class="bg" style="--art:${ART[x.k]}"></div><span class="wm">${pad(d.getDate())}</span>
+   <div class="top"><img src="logo.png" alt=""><span class="cat">${x.k==='sp'?'Evento especial':x.k==='eb'?'Escola Bíblica':'Próximo culto'}</span></div>
+   <div class="row in"><div class="dbx"><b>${pad(d.getDate())}${x.fim?'–'+x.fim.slice(8,10):''}</b><span>${MES[d.getMonth()].slice(0,3).toUpperCase()}</span></div>
+   <div class="txt"><span class="when">${W[d.getDay()].toUpperCase()}${x.fim?' E '+W[dt(x.fim).getDay()].toUpperCase():''}${x.h?' · '+esc(x.h):''}</span><h3>${esc(x.t)}</h3><p>${esc(x.s||'Venha adorar conosco. Traga sua família e um amigo.')}</p></div></div>
+   <div class="pa in"><a href="${gcal(x.c)}" target="_blank" rel="noopener">＋ Salvar na agenda</a><a class="gh" href="https://wa.me/?text=${encodeURIComponent(`Você é meu convidado! 🙌\n*${x.t}* — IEAD Maravilhas\n${longd(x.d)}${x.fim?' e '+longd(x.fim):''}${x.h?' · '+x.h:''}\nR. Igarapava, 90 – Vila Valparaíso, Santo André`)}" target="_blank" rel="noopener">Convidar no WhatsApp</a></div>
+   ${featL.length>1?`<div class="dots">${featL.map((_,i)=>`<button type="button" data-i="${i}" aria-label="Destaque ${i+1}" aria-pressed="${i===featI}"></button>`).join('')}</div>`:''}`;
+}
+$('afeat').addEventListener('click',e=>{const b=e.target.closest('.dots button');if(b){featI=+b.dataset.i;drawFeat();clearInterval(featT)}});
+function renderCal(){
+  const ym=calY+'-'+pad(calM+1);
+  $('calLbl').textContent=MES[calM]+' '+calY;
+  const first=new Date(calY,calM,1),n=new Date(calY,calM+1,0).getDate();
+  const days=[];for(let d=1;d<=n;d++){const ds=ym+'-'+pad(d);days.push([ds,itemsOn(ds)])}
+  const counts={todos:0,cu:0,eb:0,sp:0};days.forEach(([,it])=>it.forEach(x=>{counts.todos++;counts[x.k]++}));
+  $('pfilt').innerHTML=['todos','cu','eb','sp'].map(k=>`<button type="button" data-k="${k}" aria-pressed="${pf===k}">${k==='todos'?'Tudo':KL[k]} <small style="opacity:.6">${counts[k]}</small></button>`).join('');
+  document.querySelectorAll('#aview button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===av));
+  const mob=matchMedia('(max-width:700px)').matches;
+  if(av==='cal'&&!mob){
+    let h=['DOM','SEG','TER','QUA','QUI','SEX','SÁB'].map(x=>`<div class="h">${x}</div>`).join('');
+    for(let i=0;i<first.getDay();i++)h+='<div class="c out"></div>';
+    days.forEach(([ds,it])=>{const f=it.filter(x=>pf==='todos'||x.k===pf);h+=`<div class="c ${ds<today?'past':''} ${ds===today?'today':''}"><span class="n">${+ds.slice(8)}</span>${f.map(x=>`<a class="ev2" style="--k:${KC[x.k]}" href="${gcal(x.c)}" target="_blank" rel="noopener" title="Salvar na agenda">${x.h?`<b>${esc(x.h)}</b>`:''}${esc(x.t)}</a>`).join('')}</div>`});
+    const tail=(7-(first.getDay()+n)%7)%7;for(let i=0;i<tail;i++)h+='<div class="c out"></div>';
+    $('agenda').innerHTML=`<div class="bigcal">${h}</div>`;return;
+  }
+  const weeks=[];days.forEach(([ds,it])=>{const f=it.filter(x=>pf==='todos'||x.k===pf);if(!f.length)return;const d=dt(ds);const w=Math.floor((d.getDate()+first.getDay()-1)/7);(weeks[w]=weeks[w]||[]).push([ds,f])});
+  let k=0;
+  const html=weeks.map((arr,w)=>{if(!arr)return'';const st=Math.max(1,w*7-first.getDay()+1),en=Math.min(n,(w+1)*7-first.getDay());const sd=ym+'-'+pad(st),ed=ym+'-'+pad(en);const cnt=arr.reduce((a,b)=>a+b[1].length,0);
+    return `<section class="wcard ${ed<today?'past':''} ${sd<=today&&today<=ed?'cur':''}" style="--i:${k++}"><header><b>${pad(st)} – ${pad(en)} ${MES[calM].slice(0,3).toUpperCase()}${sd<=today&&today<=ed?'<span class="now">ESTA SEMANA</span>':''}</b><span>${cnt} ${cnt>1?'atividades':'atividade'}</span></header>
+    ${arr.map(([ds,f])=>f.map(x=>{const d=dt(ds);return `<div class="wr ${ds<today?'past':''}" style="--k:${KC[x.k]}"><div class="dd"><b>${pad(d.getDate())}</b><span>${W[d.getDay()].slice(0,3).toUpperCase()}</span></div><div><div class="tt2">${esc(x.t)}${ds===today?'<span class="tg hj">Hoje</span>':''}${x.k==='sp'?'<span class="tg sp">Especial</span>':''}</div>${x.s?`<div class="ss2">${esc(x.s)}</div>`:''}</div><div class="rt">${x.h?`<b>${esc(x.h)}</b>`:''}<a class="plus" href="${gcal(x.c)}" target="_blank" rel="noopener" aria-label="Salvar ${esc(x.t)} na agenda">＋</a></div></div>`}).join('')).join('')}</section>`}).join('');
+  $('agenda').innerHTML=html?`<div class="wgrid">${html}</div>`:'<p class="sub">Nenhuma atividade neste filtro.</p>';
+  $('agenda').querySelectorAll('.row2').forEach((r,i)=>r.style.setProperty('--i',i));
+}
+function renderNext(){
+  const t=Date.now();let best=null;
+  for(let i=0;i<45&&!best;i++){const ds=ymd(new Date(t+i*864e5));for(const x of itemsOn(ds)){if(!x.h)continue;const s0=+startOf(x.c);if(s0+2*3600e3>t&&(!best||s0<best.s0))best={x,s0}}}
+  if(!best){$('nextup').innerHTML='';return}
+  const s=Math.max(0,Math.floor((best.s0-t)/1000));
+  const cd=best.s0<=t?'Agora':(s>=86400?Math.floor(s/86400)+'d '+pad(Math.floor(s%86400/3600))+'h':pad(Math.floor(s/3600))+':'+pad(Math.floor(s%3600/60))+':'+pad(s%60));
+  $('nextup').innerHTML=`<span>Próxima: <b>${esc(best.x.t)}</b> · ${W[dt(best.x.c.data).getDay()].toLowerCase()} ${esc(best.x.h)}</span><span class="cd">${cd}</span>`;
+}
+$('pfilt').addEventListener('click',e=>{const b=e.target.closest('button');if(b){pf=b.dataset.k;renderCal()}});
+$('aview').addEventListener('click',e=>{const b=e.target.closest('button');if(b){av=b.dataset.v;renderCal()}});
+$('calPrev').onclick=()=>{calM--;if(calM<0){calM=11;calY--}renderCal()};
+$('calNext').onclick=()=>{calM++;if(calM>11){calM=0;calY++}renderCal()};
+/* ao vivo */
+function weeklyNext(t){for(let i=0;i<8;i++){const d=new Date(t+i*864e5);const ds=d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());const w=d.getDay();const h=w===0?'18h30':w===3?'20h':null;if(h){const c={data:ds,hora:h,titulo:w===0?'Culto de celebração':'Culto de ensino e oração'};if(+startOf(c)+2*3600e3>t)return c}}}
+function renderLive(){
+  const T=C&&C.transmissao||{};const t=Date.now();
+  const all=(E?E.meses.flatMap(m=>m.cultos):[]).concat([weeklyNext(t)]).filter(Boolean).sort((a,b)=>startOf(a)-startOf(b));
+  const live=all.find(c=>t>=+startOf(c)&&t<+startOf(c)+2*3600e3);const nx=live||all.find(c=>+startOf(c)>t);
+  const main=T.youtube||T.instagram||T.facebook;
+  $('screen').innerHTML=`<div class="st">${live?'<span class="live">AO VIVO</span>':'<span class="off">Fora do ar</span>'}</div><img src="logo.png" alt=""><h3>${live?esc(live.titulo):'Próxima transmissão'}</h3><p>${nx?longd(nx.data)+' · '+esc(nx.hora):''}</p>${main?`<a class="play" href="${esc(main)}" target="_blank" rel="noopener" aria-label="Assistir"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#1a1205"/></svg></a>`:''}`;
+}
+function renderLiveBtns(){
+  const T=C&&C.transmissao||{};const ok=u=>/^https:\/\//.test(u||'');
+  const b=[['youtube','Assistir no YouTube','gold'],['instagram','Instagram','ghost'],['facebook','Facebook','ghost']].filter(([k])=>ok(T[k]));
+  $('liveBtns').innerHTML=b.length?b.map(([k,l,c])=>`<a class="btn ${c}" href="${esc(T[k])}" target="_blank" rel="noopener">${l}</a>`).join(''):'<span class="btn gold" aria-disabled="true">Link da transmissão em breve</span>';
+}
+/* ofertas */
+function renderPix(){
+  const o=C&&C.oferta;if(!o){$('pixcard').innerHTML='';return}
+  $('pixcard').innerHTML=`<div class="lbl">Pix · chave ${esc(o.tipo)}</div><div class="qr"><img src="pix.png" alt="QR Code Pix da igreja"></div><div class="key">${esc(o.chave)}</div><div class="fav">${esc(o.favorecido)}</div><div class="btns"><button class="btn gold" type="button" id="pixKey">Copiar chave</button><button class="btn ghost" type="button" id="pixCode">Pix Copia e Cola</button></div><p class="small" style="color:#b5c2d8">Confira o favorecido no app do banco antes de confirmar.</p>`;
+  $('pixKey').onclick=()=>copy(o.chave.replace(/\D/g,''));$('pixCode').onclick=()=>copy(o.copiaecola);
+}
+function renderDev(){
+  if(!C)return;
+  document.querySelectorAll('.dtab').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===devK));
+  const all=C.devocionais[devK].itens.slice().sort((a,b)=>b.data.localeCompare(a.data));const L=all.filter(x=>x.data<=today).length?all.filter(x=>x.data<=today):all;
+  const d=L[devI];if(!d){$('dev').innerHTML='<p>Em breve.</p>';return}
+  const serie=C.devocionais[devK].serie;
+  const txt=`*${serie.toUpperCase()}*${d.dia?' · Dia '+d.dia:''}\n\n*${d.titulo.toUpperCase()}*\n\n"${d.versiculo}"\n${d.ref}\n\n${d.texto.map(p=>p.replace(/\*\*/g,'*')).join('\n\n')}\n\n*Oração:* ${d.oracao}`;
+  $('dev').innerHTML=`<div class="dev"><aside class="devside"><div class="day">${esc(serie)}${d.dia?' · Dia '+esc(d.dia):''} · ${ddmm(d.data)}</div><h3>${esc(d.titulo)}</h3><blockquote>${esc(d.versiculo)}</blockquote><cite>${esc(d.ref)}</cite></aside>
+  <div class="devbody">${d.texto.map(p=>`<p>${bold(p)}</p>`).join('')}<p class="prayer"><b>Oração:</b> ${esc(d.oracao)}</p>
+  <div class="tools"><button class="chip" type="button" id="dcopy">Copiar</button><a class="chip" href="https://wa.me/?text=${encodeURIComponent(txt)}" target="_blank" rel="noopener">Enviar no WhatsApp</a></div>
+  <div class="pager"><button type="button" id="dprev" aria-label="Devocional anterior" ${devI>=L.length-1?'disabled':''}>‹</button><span>${devI===0?'Devocional de hoje':longd(d.data)}</span><button type="button" id="dnext" aria-label="Devocional mais recente" ${devI===0?'disabled':''}>›</button></div></div></div>`;
+  $('dcopy').onclick=()=>copy(txt);$('dprev').onclick=()=>{devI++;renderDev()};$('dnext').onclick=()=>{devI--;renderDev()};
+}
+document.querySelectorAll('.dtab').forEach(b=>b.addEventListener('click',()=>{devK=b.dataset.k;devI=0;renderDev()}));
+
+/* escalas */
+const months=()=>{const l=E.meses.slice();if(showDraft&&E.rascunho)l.push(E.rascunho);return l};
+function pickDefault(){const ms=months(),ym=today.slice(0,7);if(showDraft&&E.rascunho)return E.rascunho.id;return(ms.find(m=>m.id===ym)||ms.filter(m=>m.id<ym).pop()||ms[0]).id}
+const cultoOf=(m,d)=>m.cultos.find(c=>c.data===d);
+const datesOf=m=>[...new Set(m.cultos.map(c=>c.data).concat(m.escalas.flatMap(e=>e.linhas.map(l=>l.data))))].sort();
+const rolesOf=(m,d)=>m.escalas.map(e=>{const l=e.linhas.find(x=>x.data===d);return l?{e,l}:null}).filter(Boolean);
+const short=e=>({direcao:'Direção',midia:'Mídia',recepcao:'Recepção',oficiais:'Oficiais',ceia:'Ceia'}[e.id]||e.nome);
+function groupOf(m,d){const w=dt(d).getDay();if(w===0)return'Domingos';if(w===3)return'Quartas-feiras';const c=cultoOf(m,d);return W[w]+' '+ddmm(d)+(c?' — '+c.titulo:'')}
+function gcal(c,what){const s=startOf(c),e=new Date(s.getTime()+2*3600e3);const f=x=>x.getFullYear()+pad(x.getMonth()+1)+pad(x.getDate())+'T'+pad(x.getHours())+pad(x.getMinutes())+'00';
+  return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent((what?what+' · ':'')+c.titulo+' — IEAD Maravilhas')+'&dates='+f(s)+'/'+f(e)+'&ctz=America/Sao_Paulo&location='+encodeURIComponent('R. Igarapava, 90 - Vila Valparaíso, Santo André - SP')}
+function renderCount(){
+  if(!E)return;
+  const all=E.meses.flatMap(m=>m.cultos.map(c=>({c,m}))).sort((a,b)=>startOf(a.c)-startOf(b.c));const t=Date.now();
+  const live=all.find(x=>t>=+startOf(x.c)&&t<+startOf(x.c)+2*3600e3);const nx=live||all.find(x=>+startOf(x.c)>t);
+  if(!nx){$('count').innerHTML='<p class="k">Nossos cultos</p><p class="t">Domingo 18h30 · Quarta 20h</p>';return}
+  const {c,m}=nx;const r=rolesOf(m,c.data);const dir=r.find(x=>x.e.id==='direcao');
+  let clock;if(live)clock='<p style="margin:18px 0"><span class="live">Acontecendo agora</span></p>';
+  else{const s=Math.max(0,Math.floor((startOf(c)-t)/1000));clock=`<div class="clock"><div><b>${Math.floor(s/86400)}</b><span>dias</span></div><div><b>${pad(Math.floor(s%86400/3600))}</b><span>horas</span></div><div><b>${pad(Math.floor(s%3600/60))}</b><span>min</span></div><div><b>${pad(s%60)}</b><span>seg</span></div></div>`}
+  $('count').innerHTML=`<p class="k">${live?'Agora':'Próximo culto'}</p><p class="t">${esc(c.titulo)}</p><p class="s">${longd(c.data)} · ${esc(c.hora)}${c.sub?' · '+esc(c.sub):''}</p>${clock}
+   <div class="who">${dir?`<div><b>Direção</b>${esc(dir.l.v[0])}</div><div><b>Pregação</b>${esc(dir.l.v[1])}</div>`:''}</div>
+   <div class="btns" style="margin-top:18px"><a class="btn ghost" style="min-height:44px" href="${gcal(c)}" target="_blank" rel="noopener">Adicionar à agenda</a></div>`;
+}
+const MC={direcao:'#16305e',midia:'#7a4fb5',recepcao:'#c5761a',oficiais:'#2f7d6d',ceia:'#b3362a'};
+const MI={direcao:'<path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3"/>',midia:'<rect x="2" y="6" width="14" height="12" rx="2"/><path d="m16 10 6-3v10l-6-3"/>',recepcao:'<path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>',oficiais:'<path d="M12 2 4 6v6c0 5 3.5 8.5 8 10 4.5-1.5 8-5 8-10V6z"/>',ceia:'<path d="M8 2h8l-1 8a3 3 0 0 1-6 0z"/><path d="M12 13v7M8 22h8"/>'};
+const ico=id=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${MI[id]||MI.direcao}</svg>`;
+const AVC=['#16305e','#c5761a','#2f7d6d','#7a4fb5','#b3362a','#3b6db3','#8a5a2b','#4f6b2f'];
+const hue=n=>{let h=0;for(const c of n)h=(h*31+c.charCodeAt(0))>>>0;return AVC[h%AVC.length]};
+const initials=n=>{const p=n.replace(/^(Pr|Pra|Presb|Dc|Dca|Miss|Ev)\.\s*/i,'').replace(/\(.*?\)/g,'').trim().split(/\s+/);return((p[0]||'?')[0]+(p[1]?p[1][0]:'')).toUpperCase()};
+const people=v=>String(v||'').split(/\s*(?:\/|,|\se\s)\s*/).map(x=>x.trim()).filter(Boolean);
+function pills(v,q){return people(v).map(n=>`<span class="pill ${q&&n.toLowerCase().includes(q)?'hit':''}"><span class="av" style="--c:${hue(n)}">${esc(initials(n))}</span>${esc(n)}</span>`).join('')}
+let selD=null;
+const firstName=n=>{const t=n.replace(/\(.*?\)/g,'').trim();const m=t.match(/^((?:Pr|Pra|Presb|Dc|Dca|Miss|Ev)\.\s*)?(\S+)/i);return m?(m[1]||'')+m[2]:t};
+function per(n,q,cls){return `<span class="${cls} ${q&&n.toLowerCase().includes(q)?'hit':''}"><span class="av" style="--c:${hue(n)}">${esc(initials(n))}</span><b>${esc(cls==='mini'?firstName(n):n)}</b></span>`}
+function shareTxt(m,d){const c=cultoOf(m,d);let t=`*ESCALA – ${(c?c.titulo:'Culto').toUpperCase()}*\n${longd(d)}${c?' · '+c.hora:''}\nIEAD Maravilhas\n`;rolesOf(m,d).forEach(({e,l})=>{t+=`\n*${e.nome}*\n`;e.colunas.forEach((col,i)=>{t+=`${e.colunas.length>1?col+': ':''}${l.v[i]}\n`});if(l.extra)t+=l.extra+'\n'});return t+'\nDeus abençoe o seu serviço! 🙏'}
+function renderEsc(){
+  const m=months().find(x=>x.id===cur);
+  $('months').innerHTML=months().map(x=>`<button class="chip" type="button" data-id="${esc(x.id)}" aria-pressed="${x.id===cur}">${esc(x.titulo)}${x.status==='rascunho'?' · rascunho':''}</button>`).join('');
+  $('draftbar').innerHTML=m&&m.status==='rascunho'?'<div class="draft">Rascunho aguardando aprovação — ainda não é a escala oficial</div>':'';
+  $('vCulto').setAttribute('aria-pressed',mode==='culto');$('vMin').setAttribute('aria-pressed',mode==='min');
+  $('vhint').textContent=mode==='culto'?'Deslize as datas e toque em um culto':'Role para o lado para ver todas as datas';
+  if(!m){$('view').innerHTML='<p>Nenhuma escala publicada ainda.</p>';return}
+  $('filters').innerHTML=['todos',...m.escalas.map(e=>e.id)].map(id=>{const e=m.escalas.find(x=>x.id===id);return `<button class="chip" type="button" data-f="${esc(id)}" aria-pressed="${filt===id}" style="--c:${MC[id]||'var(--navy)'}">${id==='todos'?'Todos os ministérios':ico(id)+esc(short(e))}</button>`}).join('');
+  const q=$('q').value.trim().toLowerCase();
+  const hlx=s=>{s=String(s??'');if(!q)return esc(s);const i=s.toLowerCase().indexOf(q);return i<0?esc(s):esc(s.slice(0,i))+'<mark>'+esc(s.slice(i,i+q.length))+'</mark>'+esc(s.slice(i+q.length))};
+  const all=datesOf(m);const nextD=all.find(d=>d>=today);
+  if(!selD||!all.includes(selD))selD=nextD||all[0];
+  const ok=e=>filt==='todos'||e.id===filt;
+  if(mode==='culto'){
+    const d=selD,c=cultoOf(m,d),dd=dt(d),rs=rolesOf(m,d).filter(x=>ok(x.e)),idx=all.indexOf(d);
+    const rail=`<div class="rail" id="rail" role="tablist" aria-label="Datas do mês">${all.map(x=>{const cx=cultoOf(m,x),dx=dt(x);return `<button type="button" role="tab" class="rd ${cx&&cx.destaque?'sp':''} ${x===nextD?'nx':''} ${x<today?'past':''}" data-d="${x}" aria-selected="${x===d}"><span class="w">${W[dx.getDay()].slice(0,3).toUpperCase()}</span><b>${pad(dx.getDate())}</b><span class="h">${cx?esc(cx.hora):''}</span></button>`}).join('')}</div>`;
+    const gold=c&&c.destaque;
+    const sheet=`<div class="sheet" id="sheet"><div class="sh-l ${gold?'gold':''}"><img class="crest2" src="logo.png" alt="">
+      <div class="nav2"><button type="button" id="sPrev" aria-label="Culto anterior" ${idx<=0?'disabled style="opacity:.3"':''}>‹</button><button type="button" id="sNext" aria-label="Próximo culto" ${idx>=all.length-1?'disabled style="opacity:.3"':''}>›</button></div>
+      <span class="k2">${d===nextD?'PRÓXIMO CULTO':d<today?'CULTO REALIZADO':'ESCALA DO CULTO'}</span>
+      <span class="big">${pad(dd.getDate())}</span><span class="wk2">${W[dd.getDay()]} · ${MES[dd.getMonth()]}</span>
+      <h3>${esc(c?c.titulo:'Culto')}</h3><span class="meta">${c?esc(c.hora):''}${c&&c.sub?' · '+esc(c.sub):''}</span>
+      ${d>=today?`<span class="cdown" data-cdd="${d}"></span>`:''}
+      <div class="acts"><a class="pri" href="https://wa.me/?text=${encodeURIComponent(shareTxt(m,d))}" target="_blank" rel="noopener">Compartilhar escala no WhatsApp</a>${c?`<a href="${gcal(c)}" target="_blank" rel="noopener">＋ Adicionar à agenda</a>`:''}<button type="button" id="sCopy">Copiar escala</button></div></div>
+      <div class="sh-r">${rs.length?rs.map(({e,l})=>`<div class="mgrp" style="--c:${MC[e.id]||'#16305e'}"><div class="mgh"><i>${ico(e.id)}</i><b>${esc(e.nome)}</b><span>${people(l.v.join(' / ')).length} ${people(l.v.join(' / ')).length>1?'pessoas':'pessoa'}</span></div>${e.colunas.map((col,i)=>`<div class="rrow"><small>${esc(e.colunas.length>1?col:'Equipe')}</small><div class="who2">${people(l.v[i]).map(n=>per(n,q,'per')).join('')}</div></div>`).join('')}${l.extra?`<div class="rrow"><small>Também</small><span class="x">${hlx(l.extra)}</span></div>`:''}</div>`).join(''):'<p class="sub">Nenhuma escala deste ministério neste culto.</p>'}</div></div>`;
+    $('view').innerHTML=rail+sheet;
+    const sel=$('rail').querySelector('[aria-selected=true]');if(sel){const r=$('rail');r.scrollLeft=sel.offsetLeft-r.clientWidth/2+sel.clientWidth/2}
+    $('sCopy').onclick=()=>copy(shareTxt(m,d));
+    $('sPrev').onclick=()=>{if(idx>0){selD=all[idx-1];renderEsc()}};$('sNext').onclick=()=>{if(idx<all.length-1){selD=all[idx+1];renderEsc()}};
+  }else{
+    const es=m.escalas.filter(ok);
+    $('view').innerHTML=`<div class="mxw"><table class="mx"><thead><tr><th class="fc">Função</th>${all.map(x=>{const cx=cultoOf(m,x),dx=dt(x);return `<th class="${cx&&cx.destaque?'sp':''} ${x===nextD?'nx':''} ${x<today?'past':''}"><span class="w">${W[dx.getDay()].slice(0,3).toUpperCase()}${cx?' · '+esc(cx.hora):''}</span><span class="d">${pad(dx.getDate())}</span></th>`}).join('')}</tr></thead><tbody>
+      ${es.map(e=>`<tr class="gh" style="--c:${MC[e.id]||'#16305e'}"><td class="fc"><i>${ico(e.id)}</i>${esc(e.nome)}</td>${all.map(()=>'<td></td>').join('')}</tr>`+e.colunas.map((col,i)=>`<tr><td class="fc">${esc(e.colunas.length>1?col:'Equipe')}</td>${all.map(x=>{const l=e.linhas.find(y=>y.data===x);return `<td class="c ${x<today?'past':''} ${x===nextD?'nx':''}">${l&&l.v[i]?people(l.v[i]).map(n=>per(n,q,'mini')).join(''):'<span class="dash">—</span>'}</td>`}).join('')}</tr>`).join('')).join('')}
+    </tbody></table></div>`;
+  }
+  $('remember').textContent=store.get('meuNome')?'Esquecer meu nome':'Lembrar meu nome';
+  tickNext();
+  if(!q){$('found').innerHTML='';return}
+  const hits=[];m.escalas.forEach(e=>e.linhas.forEach(l=>{l.v.forEach((v,i)=>{if(String(v).toLowerCase().includes(q))hits.push({d:l.data,t:e.colunas.length>1?e.colunas[i]:'',w:short(e),id:e.id})});if(l.extra&&l.extra.toLowerCase().includes(q))hits.push({d:l.data,t:l.extra.split(':')[0],w:short(e),id:e.id})}));
+  hits.sort((a,b)=>a.d.localeCompare(b.d));
+  const name=$('q').value.trim();
+  $('found').innerHTML=hits.length?`<div class="mhead"><span class="av" style="--c:${hue(name)}">${esc(initials(name))}</span><div><b>Suas escalas em ${esc(MES[+m.id.slice(5)-1])}</b><span>Você serve ${hits.length} ${hits.length>1?'vezes':'vez'}. Toque para salvar na agenda.</span></div></div>`+hits.map((h,i)=>{const c=cultoOf(m,h.d)||{data:h.d,hora:'19h30',titulo:'Culto'};const dd=dt(h.d);return `<div class="ticket" style="--c:${MC[h.id]||'#16305e'};--i:${i}"><div class="td"><b>${pad(dd.getDate())}</b><span>${W[dd.getDay()].slice(0,3).toUpperCase()}</span></div><div class="tb"><b>${esc(h.w)}${h.t?' · '+esc(h.t):''}</b><span>${esc(c.titulo)} · ${esc(c.hora)}</span><a href="${gcal(c,h.w)}" target="_blank" rel="noopener">＋ Salvar na agenda</a></div></div>`}).join(''):'<p class="none">Nenhuma escala com esse nome neste mês.</p>';
+}
+$('view').addEventListener('click',e=>{const b=e.target.closest('.rd');if(b){selD=b.dataset.d;renderEsc()}});
+function tickNext(){const el=document.querySelector('[data-cdd]');if(!el||!E)return;const m=months().find(x=>x.id===cur);const c=m&&cultoOf(m,el.dataset.cdd);if(!c){el.remove();return}const s=Math.floor((startOf(c)-Date.now())/1000);el.textContent=s<=0&&s>-7200?'● Acontecendo agora':s<=0?'Culto realizado':'Começa em '+(s>=86400?Math.floor(s/86400)+'d '+pad(Math.floor(s%86400/3600))+'h '+pad(Math.floor(s%3600/60))+'min':pad(Math.floor(s/3600))+':'+pad(Math.floor(s%3600/60))+':'+pad(s%60))}
+$('months').addEventListener('click',ev=>{const b=ev.target.closest('button');if(b){cur=b.dataset.id;filt='todos';renderEsc()}});
+$('filters').addEventListener('click',ev=>{const b=ev.target.closest('button');if(b){filt=b.dataset.f;renderEsc()}});
+$('vCulto').onclick=()=>{mode='culto';renderEsc()};$('vMin').onclick=()=>{mode='min';renderEsc()};
+$('q').addEventListener('input',renderEsc);
+$('remember').onclick=()=>{if(store.get('meuNome')){store.set('meuNome',null);toast('Nome esquecido')}else if($('q').value.trim()){store.set('meuNome',$('q').value.trim());toast('Pronto! Na próxima visita suas escalas já aparecem')}else toast('Digite seu nome primeiro');renderEsc()};
+addEventListener('hashchange',()=>{const d=location.hash==='#rascunho';if(d!==showDraft&&E){showDraft=d;cur=pickDefault();renderEsc()}});
+
+/* cadastro */
+const F={
+ base:[['nome','Nome completo','text',1,'full'],['whats','WhatsApp','tel',1],['nasc','Data de nascimento','date',0],['bairro','Bairro / cidade','text',0],['email','E-mail','email',0]],
+ 'Visitante':[['como','Como conheceu a igreja?','select',0,'',['Convite de um amigo ou familiar','Redes sociais','Passei em frente','Evento da igreja','Outro']],['visita','Gostaria de receber uma visita ou ligação?','select',0,'',['Sim, por favor','Só uma mensagem','Não, obrigado']],['oracao','Pedido de oração','textarea',0,'full']],
+ 'Membro':[['civil','Estado civil','select',0,'',['Solteiro(a)','Casado(a)','Viúvo(a)','Divorciado(a)']],['batismo','Data do batismo','date',0],['cargo','Possui cargo eclesiástico?','select',0,'',['Não possuo','Auxiliar / Cooperador(a)','Diácono / Diaconisa','Presbítero','Evangelista','Missionário(a)','Pastor(a)','Outro']],['cargoobs','Se sim, qual e desde quando?','text',0],['ministerio','Ministério em que serve','select',0,'',['Ainda não sirvo','Louvor','Recepção','Mídia & Projeção','Oficiais','Jovens','Mulheres','Escola Bíblica','Kids','Voluntários','Obra Social']],['endereco','Endereço completo','text',0,'full']],
+ 'Quero servir':[['area','Onde você quer servir?','select',1,'',['Louvor','Recepção','Mídia & Projeção','Oficiais','Jovens','Mulheres','Escola Bíblica','Kids','Voluntários','Obra Social']],['membro','Você já é membro da igreja?','select',0,'',['Sim','Não, mas congrego','Ainda não congrego']],['dons','Conte seus dons e disponibilidade','textarea',0,'full']],
+ 'Quero ser membro':[['situacao','Situação','select',1,'',['Quero me batizar','Já sou batizado(a) em outra igreja','Ainda estou conhecendo']],['igreja','Igreja anterior (se houver)','text',0],['oracao','Conte um pouco sobre você','textarea',0,'full']]
+};
+function renderForm(){
+  document.querySelectorAll('.types button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===tipo));
+  const keep={};document.querySelectorAll('#fields [name]').forEach(i=>keep[i.name]=i.value);
+  $('fields').innerHTML=F.base.concat(F[tipo]).map(([n,l,t,r,cl,opts])=>`<div class="field ${cl||''}"><label for="f_${n}">${l}${r?' <span class="req">*</span>':''}</label>${t==='select'?`<select id="f_${n}" name="${n}"><option value="">Selecione</option>${opts.map(o=>`<option>${o}</option>`).join('')}</select>`:t==='textarea'?`<textarea id="f_${n}" name="${n}"></textarea>`:`<input id="f_${n}" name="${n}" type="${t}" ${t==='tel'?'inputmode="tel" placeholder="(11) 90000-0000"':''} ${n==='nome'?'autocomplete="name"':''}>`}</div>`).join('');
+  document.querySelectorAll('#fields [name]').forEach(i=>{if(keep[i.name])i.value=keep[i.name]});
+  if(tipo==='Quero servir'&&serveIn&&$('f_area')){$('f_area').value=serveIn;serveIn=''}
+}
+function bindTypes(){document.querySelector('.types').addEventListener('click',e=>{const b=e.target.closest('button');if(b){tipo=b.dataset.t;renderForm()}})}
+$('form').dataset.h=$('form').innerHTML;bindTypes();
+$('form').addEventListener('submit',e=>{
+  e.preventDefault();
+  const defs=F.base.concat(F[tipo]);const v={};defs.forEach(([n])=>v[n]=$('f_'+n).value.trim());
+  const miss=defs.filter(d=>d[3]&&!v[d[0]]).map(d=>d[1]);
+  if(miss.length){$('ferr').textContent='Preencha: '+miss.join(', ');return}
+  if(v.whats.replace(/\D/g,'').length<10){$('ferr').textContent='Confira o WhatsApp com DDD.';return}
+  if(!$('lgpd').checked){$('ferr').textContent='Marque a autorização de uso dos dados.';return}
+  $('ferr').textContent='';
+  const fmt=x=>/^\d{4}-\d{2}-\d{2}$/.test(x)?x.split('-').reverse().join('/'):x;
+  const txt=`*CADASTRO – ${tipo.toUpperCase()}*\nIEAD Maravilhas\n\n`+defs.filter(([n])=>v[n]).map(([n,l])=>`*${l}:* ${fmt(v[n])}`).join('\n')+`\n\nEnviado pelo site em ${new Date().toLocaleDateString('pt-BR')}.`;
+  const num=(C&&C.contato&&C.contato.whatsapp||'').replace(/\D/g,'');
+  const url='https://wa.me/'+num+'?text='+encodeURIComponent(txt);
+  const formHTML=$('form').dataset.h;$('form').innerHTML=`<div class="okbox"><img src="logo.png" alt="" style="width:80px"><h3>Quase lá, ${esc(v.nome.split(' ')[0])}!</h3><p>Toque no botão para enviar sua ficha${num?' para a secretaria':''} pelo WhatsApp.</p><a class="btn gold" href="${url}" target="_blank" rel="noopener">Enviar pelo WhatsApp</a><p class="small">Se o WhatsApp não abrir, copie a ficha e envie para a secretaria.</p><pre id="ficha"></pre><button class="chip" type="button" id="fcopy">Copiar ficha</button> <button class="chip" type="button" id="fnew">Novo cadastro</button></div>`;
+  $('ficha').textContent=txt;$('fcopy').onclick=()=>copy(txt);$('fnew').onclick=()=>{$('form').innerHTML=formHTML;bindTypes();renderForm()};
+});
+renderForm();
+
+/* pedido pastoral */
+$('p_pastor').addEventListener('click',e=>{const b=e.target.closest('button');if(b)$('p_pastor').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+$('pform').addEventListener('submit',e=>{
+  e.preventDefault();const g=id=>$(id).value.trim();
+  if(!g('p_nome')||!g('p_tipo')){$('perr').textContent='Preencha nome e assunto.';return}
+  if(g('p_whats').replace(/\D/g,'').length<10){$('perr').textContent='Confira o WhatsApp com DDD.';return}
+  $('perr').textContent='';
+  const pr=$('p_pastor').querySelector('[aria-pressed=true]').textContent;
+  const txt=`*AGENDA PASTORAL – PEDIDO DE CONVERSA*\nIEAD Maravilhas\n\n*Nome:* ${g('p_nome')}\n*WhatsApp:* ${g('p_whats')}\n*Assunto:* ${g('p_tipo')}\n*Pastor:* ${pr}\n*Melhor dia:* ${g('p_dia')||'Tanto faz'}\n*Período:* ${g('p_per')||'Tanto faz'}`+(g('p_msg')?`\n*Mensagem:* ${g('p_msg')}`:'')+`\n\nEnviado pelo site.`;
+  const num=(C&&C.contato&&C.contato.whatsapp||'').replace(/\D/g,'');
+  const h=$('pform').innerHTML;
+  $('pform').innerHTML=`<div class="okbox"><h3>Recebemos seu pedido</h3><p>Toque abaixo para enviar pelo WhatsApp. A secretaria confirma o horário com você.</p><a class="btn gold" href="https://wa.me/${num}?text=${encodeURIComponent(txt)}" target="_blank" rel="noopener">Enviar pelo WhatsApp</a><p class="small">Seu pedido é tratado com sigilo.</p><button class="chip" type="button" id="pback">Fazer outro pedido</button></div>`;
+  $('pback').onclick=()=>location.reload();
+});
+
+/* app instalável */
+{let dp=null;const ib=$('inst');const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+ const hosted=!/claude\.(ai|site)|claudeusercontent/.test(location.hostname);
+ if(hosted&&'serviceWorker' in navigator){try{navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}}
+ addEventListener('beforeinstallprompt',e=>{e.preventDefault();dp=e;if(!standalone)ib.hidden=false});
+ if(hosted&&ios&&!standalone)ib.hidden=false;
+ ib.onclick=async()=>{if(dp){dp.prompt();try{await dp.userChoice}catch(e){}dp=null;ib.hidden=true}else if(ios){$('iosm').hidden=false}};
+ $('iosx').onclick=()=>$('iosm').hidden=true;$('iosm').onclick=e=>{if(e.target.id==='iosm')$('iosm').hidden=true};
+ addEventListener('appinstalled',()=>{ib.hidden=true;toast('App instalado!')});}
+/* palavra que alterna */
+{const words=['pertencer','adorar','crescer','servir','recomeçar'];let k=0;const el=$('rot');
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{el.classList.add('out');setTimeout(()=>{k=(k+1)%words.length;el.textContent=words[k];el.classList.remove('out')},450)},2800)}
+/* progresso e voltar ao topo */
+addEventListener('scroll',()=>{const h=document.documentElement;const p=h.scrollTop/(h.scrollHeight-h.clientHeight||1);$('pbar').style.width=(p*100)+'%';$('totop').classList.toggle('on',h.scrollTop>900)},{passive:true});
+document.querySelectorAll('.min,.tcard,.ptypes>div').forEach((el,i,arr)=>el.style.setProperty('--i',[...el.parentNode.children].indexOf(el)));
+/* brilho que acompanha o cursor */
+const hero=$('inicio');if(matchMedia('(pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion: reduce)').matches){hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect();$('glow').style.setProperty('--gx',(e.clientX-r.left)+'px');$('glow').style.setProperty('--gy',(e.clientY-r.top)+'px')})}
+
+/* animações */
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);x.target.querySelectorAll('[data-n]').forEach(countUp)}}),{threshold:.08});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+function countUp(el){const n=+el.dataset.n;let i=0;const step=()=>{i++;el.textContent=Math.round(n*Math.min(1,i/30));if(i<30)requestAnimationFrame(step)};if(matchMedia('(prefers-reduced-motion: reduce)').matches)el.textContent=n;else step()}
+const links=[...document.querySelectorAll('#links a')];
+const spy=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+x.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+['programacao','aovivo','palavra','devocionais','escalas','ministerios','pastoral','historia','ofertas','cadastro'].forEach(id=>spy.observe($(id)));
+const saved=store.get('meuNome');if(saved)$('q').value=saved;
+
+fetch('escalas.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{E=j;cur=pickDefault();renderEsc();renderCount();renderCal();renderNext();renderPosters();if(C)renderLive();setInterval(()=>{renderCount();renderNext();tickNext();if(C)renderLive()},1000)}).catch(()=>{$('view').innerHTML='<p>Não foi possível carregar as escalas. Atualize a página.</p>'});
+fetch('conteudo.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{C=j;renderWord();renderDev();renderEvents();renderPix();renderLiveBtns();renderLive();if(E){renderCal();renderNext();renderPosters()}if(C.contato&&C.contato.endereco)$('addr').textContent=C.contato.endereco}).catch(()=>{$('word').innerHTML='<p>Não foi possível carregar a Palavra do Dia.</p>'});
+}
+</script>
+</body>
+</html>

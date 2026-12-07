@@ -1,0 +1,318 @@
+{
+ "igreja": "Assembleia de Deus das Maravilhas",
+ "cidade": "Santo André",
+ "meses": [
+  {
+   "id": "2026-12",
+   "titulo": "Dezembro 2026",
+   "status": "publicado",
+   "atualizado": "2026-11-30",
+   "cultos": [
+    {
+     "data": "2026-12-02",
+     "hora": "20h",
+     "titulo": "Culto de Oração e Palavra"
+    },
+    {
+     "data": "2026-12-05",
+     "hora": "19h30",
+     "titulo": "Aniversário da Igreja",
+     "sub": "1º dia de celebração",
+     "destaque": true
+    },
+    {
+     "data": "2026-12-06",
+     "hora": "18h30",
+     "titulo": "Aniversário da Igreja",
+     "sub": "2º dia de celebração",
+     "destaque": true
+    },
+    {
+     "data": "2026-12-09",
+     "hora": "20h",
+     "titulo": "Culto de Ensino"
+    },
+    {
+     "data": "2026-12-13",
+     "hora": "18h30",
+     "titulo": "Culto da Família"
+    },
+    {
+     "data": "2026-12-16",
+     "hora": "20h",
+     "titulo": "Culto de Oração e Palavra"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "09h",
+     "titulo": "Culto + Santa Ceia + Confraternização",
+     "sub": "Encerramento das atividades de 2026",
+     "destaque": true
+    }
+   ],
+   "escalas": [
+    {
+     "id": "direcao",
+     "nome": "Direção & Pregação",
+     "colunas": [
+      "Direção",
+      "Pregação"
+     ],
+     "linhas": [
+      {
+       "data": "2026-12-02",
+       "v": [
+        "Presb. Michael",
+        "Pr. Convidado"
+       ]
+      },
+      {
+       "data": "2026-12-05",
+       "v": [
+        "Pr. Marcos",
+        "Pr. Marcelo Zauizio (preletor)"
+       ],
+       "extra": "Louvor: Pr. Marcelo Gonçalves e Banda"
+      },
+      {
+       "data": "2026-12-06",
+       "v": [
+        "Pr. Mazzei",
+        "Pr. Marco Andrade"
+       ]
+      },
+      {
+       "data": "2026-12-09",
+       "v": [
+        "Dca. Francyelle",
+        "Ev. Ivaldo"
+       ]
+      },
+      {
+       "data": "2026-12-13",
+       "v": [
+        "Presb. Michael",
+        "Pr. Marcos"
+       ]
+      },
+      {
+       "data": "2026-12-16",
+       "v": [
+        "Pr. Marcos",
+        "Pr. Jorge"
+       ]
+      },
+      {
+       "data": "2026-12-20",
+       "v": [
+        "Pra. Aline",
+        "Pr. Mazzei"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "midia",
+     "nome": "Mídia & Projeção",
+     "colunas": [
+      "Câmera",
+      "Stories",
+      "Live",
+      "Data Show"
+     ],
+     "linhas": [
+      {
+       "data": "2026-12-02",
+       "v": [
+        "Miriam",
+        "Davi",
+        "Kauan",
+        "Lara"
+       ]
+      },
+      {
+       "data": "2026-12-05",
+       "v": [
+        "Kauan",
+        "Victoria",
+        "Rayssa",
+        "Kelly"
+       ]
+      },
+      {
+       "data": "2026-12-06",
+       "v": [
+        "Kauan",
+        "Miriam",
+        "Victoria",
+        "Lara"
+       ]
+      },
+      {
+       "data": "2026-12-09",
+       "v": [
+        "Kauan",
+        "Rayssa",
+        "Miriam",
+        "Kelly"
+       ]
+      },
+      {
+       "data": "2026-12-13",
+       "v": [
+        "Miriam",
+        "Rayssa",
+        "Davi",
+        "Kauan"
+       ]
+      },
+      {
+       "data": "2026-12-16",
+       "v": [
+        "Davi",
+        "Victoria",
+        "Rayssa",
+        "Lara"
+       ]
+      },
+      {
+       "data": "2026-12-20",
+       "v": [
+        "Kauan",
+        "Davi",
+        "Miriam",
+        "Kelly"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "recepcao",
+     "nome": "Recepção",
+     "colunas": [
+      "Responsáveis"
+     ],
+     "linhas": [
+      {
+       "data": "2026-12-02",
+       "v": [
+        "Miss. Aline e Giorgia"
+       ]
+      },
+      {
+       "data": "2026-12-05",
+       "v": [
+        "Miss. Aline e Vânia"
+       ]
+      },
+      {
+       "data": "2026-12-06",
+       "v": [
+        "Vânia e Giorgia"
+       ]
+      },
+      {
+       "data": "2026-12-09",
+       "v": [
+        "Victoria e Giorgia"
+       ]
+      },
+      {
+       "data": "2026-12-13",
+       "v": [
+        "Vânia e Giorgia"
+       ]
+      },
+      {
+       "data": "2026-12-16",
+       "v": [
+        "Dca. Thelma e Rebeca"
+       ]
+      },
+      {
+       "data": "2026-12-20",
+       "v": [
+        "Dca. Thelma e Rebeca"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "oficiais",
+     "nome": "Oficiais — Altar & Portaria",
+     "colunas": [
+      "Altar / Intercessão",
+      "Portaria"
+     ],
+     "linhas": [
+      {
+       "data": "2026-12-02",
+       "v": [
+        "Miss. Edione / Dca. Eliana",
+        "Dc. Ulisses / Dc. Ronaldo"
+       ]
+      },
+      {
+       "data": "2026-12-05",
+       "v": [
+        "Dc. Clayton / Dc. Ronaldo",
+        "Presb. Michael / Dc. Ulisses"
+       ]
+      },
+      {
+       "data": "2026-12-06",
+       "v": [
+        "Dca. Thelma / Dca. Eliana",
+        "Presb. Michael / Dc. Ronaldo"
+       ]
+      },
+      {
+       "data": "2026-12-09",
+       "v": [
+        "Dca. Thelma / Dc. Clayton",
+        "Presb. Engle / Dc. Ulisses"
+       ]
+      },
+      {
+       "data": "2026-12-13",
+       "v": [
+        "Dc. Clayton / Miss. Edione",
+        "Dc. Ronaldo / Presb. Engle"
+       ]
+      },
+      {
+       "data": "2026-12-16",
+       "v": [
+        "Miss. Aline / Dca. Francyelle",
+        "Dc. Ronaldo / Dc. Ulisses"
+       ]
+      },
+      {
+       "data": "2026-12-20",
+       "v": [
+        "Dc. Clayton / Dca. Eliana",
+        "Presb. Michael / Presb. Engle"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ceia",
+     "nome": "Santa Ceia",
+     "colunas": [
+      "Montagem da mesa"
+     ],
+     "linhas": [
+      {
+       "data": "2026-12-20",
+       "v": [
+        "Dc. Ronaldo e Vânia"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "rascunho": null
+}
