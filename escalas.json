@@ -312,6 +312,645 @@
      ]
     }
    ]
+  },
+  {
+   "id": "2027-01",
+   "titulo": "Janeiro 2027",
+   "status": "publicado",
+   "atualizado": "2026-12-29",
+   "cultos": [
+    {
+     "data": "2027-01-10",
+     "hora": "18h30",
+     "titulo": "12 Dias de Oração",
+     "sub": "1ª noite",
+     "destaque": true
+    },
+    {
+     "data": "2027-01-11",
+     "hora": "20h",
+     "titulo": "12 Dias de Oração",
+     "sub": "2ª noite",
+     "destaque": true
+    },
+    {
+     "data": "2027-01-12",
+     "hora": "20h",
+     "titulo": "12 Dias de Oração",
+     "sub": "3ª noite",
+     "destaque": true
+    },
+    {
+     "data": "2027-01-13",
+     "hora": "20h",
+     "titulo": "12 Dias de Oração",
+     "sub": "4ª noite",
+     "destaque": true
+    },
+    {
+     "data": "2027-01-14",
+     "hora": "20h",
+     "titulo": "12 Dias de Oração",
+     "sub": "5ª noite",
+     "destaque": true
+    },
+    {
+     "data": "2027-01-15",
+     "hora": "20h",
+     "titulo": "12 Dias de Oração",
+     "sub": "6ª noite",
+     "destaque": true
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "20h",
+     "titulo": "12 Dias de Oração",
+     "sub": "7ª noite",
+     "destaque": true
+    },
+    {
+     "data": "2027-01-17",
+     "hora": "18h30",
+     "titulo": "12 Dias de Oração",
+     "sub": "8ª noite",
+     "destaque": true
+    },
+    {
+     "data": "2027-01-18",
+     "hora": "20h",
+     "titulo": "12 Dias de Oração",
+     "sub": "9ª noite",
+     "destaque": true
+    },
+    {
+     "data": "2027-01-19",
+     "hora": "20h",
+     "titulo": "12 Dias de Oração",
+     "sub": "10ª noite",
+     "destaque": true
+    },
+    {
+     "data": "2027-01-20",
+     "hora": "20h",
+     "titulo": "12 Dias de Oração",
+     "sub": "11ª noite",
+     "destaque": true
+    },
+    {
+     "data": "2027-01-21",
+     "hora": "20h",
+     "titulo": "12 Dias de Oração",
+     "sub": "12ª noite",
+     "destaque": true
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "18h30",
+     "titulo": "Culto de Celebração",
+     "sub": "Série Oração"
+    },
+    {
+     "data": "2027-01-27",
+     "hora": "20h",
+     "titulo": "Culto de Libertação",
+     "sub": "Série Oração"
+    },
+    {
+     "data": "2027-01-30",
+     "hora": "09h",
+     "titulo": "Consagração dos Dizimistas",
+     "destaque": true
+    },
+    {
+     "data": "2027-01-31",
+     "hora": "18h30",
+     "titulo": "Culto com Santa Ceia",
+     "sub": "Série Oração",
+     "destaque": true
+    }
+   ],
+   "escalas": [
+    {
+     "id": "direcao",
+     "nome": "Direção & Pregação",
+     "colunas": [
+      "Direção",
+      "Pregação"
+     ],
+     "linhas": [
+      {
+       "data": "2027-01-10",
+       "v": [
+        "Pr. Mazzei",
+        "Pr. Marcos"
+       ]
+      },
+      {
+       "data": "2027-01-11",
+       "v": [
+        "Presb. Michael",
+        "Miss. Neide"
+       ]
+      },
+      {
+       "data": "2027-01-12",
+       "v": [
+        "Pr. Marcos",
+        "Pra. Aline"
+       ]
+      },
+      {
+       "data": "2027-01-13",
+       "v": [
+        "Pra. Aline",
+        "Pr. Daniel Natan"
+       ]
+      },
+      {
+       "data": "2027-01-14",
+       "v": [
+        "Pr. Marcos",
+        "Dca. Josilene"
+       ]
+      },
+      {
+       "data": "2027-01-15",
+       "v": [
+        "Pra. Aline",
+        "Dca. Francyelle"
+       ]
+      },
+      {
+       "data": "2027-01-16",
+       "v": [
+        "Pra. Aline",
+        "Pr. Eric"
+       ]
+      },
+      {
+       "data": "2027-01-17",
+       "v": [
+        "Pr. Mazzei",
+        "Pr. Robson"
+       ]
+      },
+      {
+       "data": "2027-01-18",
+       "v": [
+        "Pr. Marcos",
+        "Dc. Clayton"
+       ]
+      },
+      {
+       "data": "2027-01-19",
+       "v": [
+        "Pr. Marcos",
+        "Pr. Marcelo Zauizio"
+       ]
+      },
+      {
+       "data": "2027-01-20",
+       "v": [
+        "Presb. Michael",
+        "Dc. Ulisses"
+       ]
+      },
+      {
+       "data": "2027-01-21",
+       "v": [
+        "Pr. Mazzei",
+        "Pr. Marco Andrade"
+       ]
+      },
+      {
+       "data": "2027-01-24",
+       "v": [
+        "Pr. Mazzei",
+        "Pr. Marcos"
+       ]
+      },
+      {
+       "data": "2027-01-27",
+       "v": [
+        "Dca. Francyelle",
+        "Pra. Aline"
+       ]
+      },
+      {
+       "data": "2027-01-30",
+       "v": [
+        "Pra. Aline",
+        "Pr. Mazzei"
+       ]
+      },
+      {
+       "data": "2027-01-31",
+       "v": [
+        "Pr. Mazzei",
+        "Pr. Marcos"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "midia",
+     "nome": "Mídia & Projeção",
+     "colunas": [
+      "Câmera",
+      "Stories",
+      "Live",
+      "Data Show"
+     ],
+     "linhas": [
+      {
+       "data": "2027-01-10",
+       "v": [
+        "Kauan",
+        "Rayssa",
+        "Miriam",
+        "Lara"
+       ]
+      },
+      {
+       "data": "2027-01-11",
+       "v": [
+        "",
+        "Davi",
+        "",
+        "Kelly"
+       ]
+      },
+      {
+       "data": "2027-01-12",
+       "v": [
+        "",
+        "Rayssa",
+        "",
+        "Lara"
+       ]
+      },
+      {
+       "data": "2027-01-13",
+       "v": [
+        "Kauan",
+        "Victoria",
+        "Davi",
+        "Kelly"
+       ]
+      },
+      {
+       "data": "2027-01-14",
+       "v": [
+        "",
+        "Miriam",
+        "",
+        "Lara"
+       ]
+      },
+      {
+       "data": "2027-01-15",
+       "v": [
+        "",
+        "Rayssa",
+        "",
+        "Kauan"
+       ]
+      },
+      {
+       "data": "2027-01-16",
+       "v": [
+        "",
+        "Davi",
+        "",
+        "Lara"
+       ]
+      },
+      {
+       "data": "2027-01-17",
+       "v": [
+        "Kauan",
+        "Rayssa",
+        "Miriam",
+        "Kelly"
+       ]
+      },
+      {
+       "data": "2027-01-18",
+       "v": [
+        "",
+        "Davi",
+        "",
+        "Lara"
+       ]
+      },
+      {
+       "data": "2027-01-19",
+       "v": [
+        "",
+        "Victoria",
+        "",
+        "Kelly"
+       ]
+      },
+      {
+       "data": "2027-01-20",
+       "v": [
+        "Kauan",
+        "Davi",
+        "Miriam",
+        "Lara"
+       ]
+      },
+      {
+       "data": "2027-01-21",
+       "v": [
+        "",
+        "Rayssa",
+        "",
+        "Kelly"
+       ]
+      },
+      {
+       "data": "2027-01-24",
+       "v": [
+        "Davi",
+        "Victoria",
+        "Rayssa",
+        "Kelly"
+       ]
+      },
+      {
+       "data": "2027-01-27",
+       "v": [
+        "Miriam",
+        "Davi",
+        "Rayssa",
+        "Lara"
+       ]
+      },
+      {
+       "data": "2027-01-30",
+       "v": [
+        "",
+        "Miriam",
+        "",
+        "Kelly"
+       ]
+      },
+      {
+       "data": "2027-01-31",
+       "v": [
+        "Kauan",
+        "Davi",
+        "Rayssa",
+        "Lara"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "recepcao",
+     "nome": "Recepção",
+     "colunas": [
+      "Responsáveis"
+     ],
+     "linhas": [
+      {
+       "data": "2027-01-10",
+       "v": [
+        "Miss. Aline e Giorgia"
+       ]
+      },
+      {
+       "data": "2027-01-11",
+       "v": [
+        "Vânia e Victoria"
+       ]
+      },
+      {
+       "data": "2027-01-12",
+       "v": [
+        "Dca. Thelma e Rebeca"
+       ]
+      },
+      {
+       "data": "2027-01-13",
+       "v": [
+        "Miss. Aline e Giorgia"
+       ]
+      },
+      {
+       "data": "2027-01-14",
+       "v": [
+        "Vânia e Victoria"
+       ]
+      },
+      {
+       "data": "2027-01-15",
+       "v": [
+        "Dca. Thelma e Rebeca"
+       ]
+      },
+      {
+       "data": "2027-01-16",
+       "v": [
+        "Miss. Aline e Giorgia"
+       ]
+      },
+      {
+       "data": "2027-01-17",
+       "v": [
+        "Vânia e Victoria"
+       ]
+      },
+      {
+       "data": "2027-01-18",
+       "v": [
+        "Dca. Thelma e Rebeca"
+       ]
+      },
+      {
+       "data": "2027-01-19",
+       "v": [
+        "Miss. Aline e Giorgia"
+       ]
+      },
+      {
+       "data": "2027-01-20",
+       "v": [
+        "Vânia e Victoria"
+       ]
+      },
+      {
+       "data": "2027-01-21",
+       "v": [
+        "Dca. Thelma e Rebeca"
+       ]
+      },
+      {
+       "data": "2027-01-24",
+       "v": [
+        "Miss. Aline e Giorgia"
+       ]
+      },
+      {
+       "data": "2027-01-27",
+       "v": [
+        "Vânia e Victoria"
+       ]
+      },
+      {
+       "data": "2027-01-30",
+       "v": [
+        "Dca. Thelma e Rebeca"
+       ]
+      },
+      {
+       "data": "2027-01-31",
+       "v": [
+        "Miss. Aline e Giorgia"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "oficiais",
+     "nome": "Oficiais — Altar & Portaria",
+     "colunas": [
+      "Altar / Intercessão",
+      "Portaria"
+     ],
+     "linhas": [
+      {
+       "data": "2027-01-10",
+       "v": [
+        "Dc. Clayton / Miss. Edione",
+        "Dc. Ulisses / Presb. Engle"
+       ]
+      },
+      {
+       "data": "2027-01-11",
+       "v": [
+        "Dca. Eliana / Dca. Thelma",
+        "Dc. Ronaldo / Presb. Engle"
+       ]
+      },
+      {
+       "data": "2027-01-12",
+       "v": [
+        "Dc. Clayton / Miss. Edione",
+        "Dc. Ulisses / Dc. Ronaldo"
+       ]
+      },
+      {
+       "data": "2027-01-13",
+       "v": [
+        "Dca. Eliana / Dca. Francyelle",
+        "Presb. Michael / Presb. Engle"
+       ]
+      },
+      {
+       "data": "2027-01-14",
+       "v": [
+        "Dc. Clayton / Miss. Edione",
+        "Dc. Ulisses / Dc. Ronaldo"
+       ]
+      },
+      {
+       "data": "2027-01-15",
+       "v": [
+        "Dca. Eliana / Miss. Aline",
+        "Presb. Michael / Presb. Engle"
+       ]
+      },
+      {
+       "data": "2027-01-16",
+       "v": [
+        "Dc. Clayton / Miss. Edione",
+        "Dc. Ulisses / Dc. Ronaldo"
+       ]
+      },
+      {
+       "data": "2027-01-17",
+       "v": [
+        "Dca. Eliana / Dca. Thelma",
+        "Presb. Michael / Presb. Engle"
+       ]
+      },
+      {
+       "data": "2027-01-18",
+       "v": [
+        "Miss. Edione / Dca. Francyelle",
+        "Dc. Ulisses / Dc. Ronaldo"
+       ]
+      },
+      {
+       "data": "2027-01-19",
+       "v": [
+        "Dca. Eliana / Dca. Francyelle",
+        "Presb. Michael / Presb. Engle"
+       ]
+      },
+      {
+       "data": "2027-01-20",
+       "v": [
+        "Dc. Clayton / Miss. Edione",
+        "Presb. Engle / Dc. Ronaldo"
+       ]
+      },
+      {
+       "data": "2027-01-21",
+       "v": [
+        "Dca. Eliana / Miss. Aline",
+        "Dc. Ulisses / Dc. Ronaldo"
+       ]
+      },
+      {
+       "data": "2027-01-24",
+       "v": [
+        "Dca. Eliana / Dca. Thelma",
+        "Dc. Ulisses / Dc. Ronaldo"
+       ]
+      },
+      {
+       "data": "2027-01-27",
+       "v": [
+        "Dc. Clayton / Miss. Edione",
+        "Dc. Ulisses / Presb. Engle"
+       ]
+      },
+      {
+       "data": "2027-01-30",
+       "v": [
+        "Dca. Eliana / Dca. Francyelle",
+        "Dc. Ulisses / Dc. Ronaldo"
+       ]
+      },
+      {
+       "data": "2027-01-31",
+       "v": [
+        "Dc. Clayton / Miss. Edione",
+        "Presb. Michael / Presb. Engle"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ceia",
+     "nome": "Santa Ceia",
+     "colunas": [
+      "Montagem da mesa"
+     ],
+     "linhas": [
+      {
+       "data": "2027-01-31",
+       "v": [
+        "Dc. Ronaldo e Vânia"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "rascunho": null
