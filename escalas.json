@@ -317,8 +317,20 @@
    "id": "2027-01",
    "titulo": "Janeiro 2027",
    "status": "publicado",
-   "atualizado": "2026-12-29",
+   "atualizado": "2026-12-31",
    "cultos": [
+    {
+     "data": "2027-01-03",
+     "hora": "18h30",
+     "titulo": "Culto de Celebração",
+     "sub": "Volta das férias",
+     "destaque": true
+    },
+    {
+     "data": "2027-01-06",
+     "hora": "20h",
+     "titulo": "Culto de Libertação"
+    },
     {
      "data": "2027-01-10",
      "hora": "18h30",
@@ -438,6 +450,20 @@
       "Pregação"
      ],
      "linhas": [
+      {
+       "data": "2027-01-03",
+       "v": [
+        "Pr. Marcos",
+        "Pr. Mazzei"
+       ]
+      },
+      {
+       "data": "2027-01-06",
+       "v": [
+        "Pr. Mazzei",
+        "Pr. Marcos"
+       ]
+      },
       {
        "data": "2027-01-10",
        "v": [
@@ -562,6 +588,24 @@
       "Data Show"
      ],
      "linhas": [
+      {
+       "data": "2027-01-03",
+       "v": [
+        "Davi",
+        "Victoria",
+        "Rayssa",
+        "Kelly"
+       ]
+      },
+      {
+       "data": "2027-01-06",
+       "v": [
+        "Kauan",
+        "Davi",
+        "Miriam",
+        "Lara"
+       ]
+      },
       {
        "data": "2027-01-10",
        "v": [
@@ -716,6 +760,18 @@
      ],
      "linhas": [
       {
+       "data": "2027-01-03",
+       "v": [
+        "Dca. Thelma e Rebeca"
+       ]
+      },
+      {
+       "data": "2027-01-06",
+       "v": [
+        "Vânia e Victoria"
+       ]
+      },
+      {
        "data": "2027-01-10",
        "v": [
         "Miss. Aline e Giorgia"
@@ -821,6 +877,20 @@
       "Portaria"
      ],
      "linhas": [
+      {
+       "data": "2027-01-03",
+       "v": [
+        "Dca. Eliana / Dca. Francyelle",
+        "Presb. Michael / Dc. Ronaldo"
+       ]
+      },
+      {
+       "data": "2027-01-06",
+       "v": [
+        "Dc. Clayton / Miss. Edione",
+        "Dc. Ulisses / Presb. Engle"
+       ]
+      },
       {
        "data": "2027-01-10",
        "v": [
