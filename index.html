@@ -1014,7 +1014,7 @@ function itemsOn(ds){
   const cs=m?m.cultos.filter(c=>c.data===ds):[];
   cs.forEach(c=>out.push({k:c.destaque?'sp':'cu',h:c.hora,t:c.titulo,s:c.sub||'',c}));
   if(!m){if(w===0)out.push({k:'cu',h:'18h30',t:'Culto de celebração',s:'',c:{data:ds,hora:'18h30',titulo:'Culto de celebração'}});if(w===3)out.push({k:'cu',h:'20h',t:'Culto de libertação',s:'',c:{data:ds,hora:'20h',titulo:'Culto de libertação'}})}
-  if(w===1)out.push({k:'eb',h:'19h30',t:'Escola Bíblica',s:'Estudo da Palavra e oração',c:{data:ds,hora:'19h30',titulo:'Escola Bíblica'}});
+  if(w===1&&!(m&&(m.semEscolaBiblica||[]).includes(ds)))out.push({k:'eb',h:'19h30',t:'Escola Bíblica',s:'Estudo da Palavra e oração',c:{data:ds,hora:'19h30',titulo:'Escola Bíblica'}});
   if(!cs.length)(C&&C.eventos||[]).filter(e=>ds>=e.data&&ds<=(e.fim||e.data)).forEach(e=>out.push({k:'sp',h:'',t:e.titulo,s:e.texto,c:{data:ds,hora:'19h30',titulo:e.titulo}}));
   return out;
 }

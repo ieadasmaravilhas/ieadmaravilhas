@@ -315,9 +315,10 @@
   },
   {
    "id": "2027-01",
+      "semEscolaBiblica": ["2027-01-11", "2027-01-18"],
    "titulo": "Janeiro 2027",
    "status": "publicado",
-   "atualizado": "2026-12-31",
+   "atualizado": "2027-01-02",
    "cultos": [
     {
      "data": "2027-01-03",
@@ -880,7 +881,7 @@
       {
        "data": "2027-01-03",
        "v": [
-        "Dca. Eliana / Dca. Francyelle",
+        "Dca. Eliana / Miss. Aline",
         "Presb. Michael / Dc. Ronaldo"
        ]
       },
@@ -915,7 +916,7 @@
       {
        "data": "2027-01-13",
        "v": [
-        "Dca. Eliana / Dca. Francyelle",
+        "Dca. Eliana / Dca. Thelma",
         "Presb. Michael / Presb. Engle"
        ]
       },
@@ -930,7 +931,7 @@
        "data": "2027-01-15",
        "v": [
         "Dca. Eliana / Miss. Aline",
-        "Presb. Michael / Presb. Engle"
+        "Dc. Ulisses / Presb. Engle"
        ]
       },
       {
@@ -957,7 +958,7 @@
       {
        "data": "2027-01-19",
        "v": [
-        "Dca. Eliana / Dca. Francyelle",
+        "Dca. Eliana / Dca. Thelma",
         "Presb. Michael / Presb. Engle"
        ]
       },
