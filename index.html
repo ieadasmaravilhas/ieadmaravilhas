@@ -742,6 +742,39 @@ footer .copy{display:flex;justify-content:space-between;gap:8px 20px;flex-wrap:w
  .map{min-height:320px}
 }
 @media(prefers-reduced-motion:reduce){.scrollcue::before{animation:none}}
+/* escala profissional */
+.escmeta{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;margin:-14px 0 20px;padding:12px 18px;border:1px solid var(--hair);border-left:3px solid var(--gold);border-radius:14px;background:var(--card);font-size:13.5px;color:var(--mute)}
+.escmeta:empty{display:none}
+.escmeta b{font:600 20px/1 'Cormorant Garamond',serif;color:var(--ink);margin-right:4px}
+.escmeta .prt{margin-left:auto;min-height:40px;padding:0 18px;border-radius:999px;border:1px solid var(--gold);background:transparent;color:var(--gold);font:600 13px Montserrat,sans-serif}
+.escmeta .prt:hover{background:var(--gold);color:#1a1205}
+.sh-l .lead2{margin:18px 0 0;display:grid;gap:10px;position:relative}
+.sh-l .lead2 div{border-top:1px solid rgba(242,167,64,.35);padding-top:10px}
+.sh-l.gold .lead2 div{border-color:rgba(26,18,5,.25)}
+.sh-l .lead2 dt{font:600 10.5px Cinzel,serif;letter-spacing:.16em;text-transform:uppercase;color:#f2a740}
+.sh-l.gold .lead2 dt{color:#1a1205;opacity:.7}
+.sh-l .lead2 dd{margin:2px 0 0;font:600 21px/1.2 'Cormorant Garamond',serif}
+.sh-r{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;align-content:start}
+.sh-r>.sub{grid-column:1/-1}
+.sh-r .mgrp{margin:0;padding:16px 18px;border:1px solid var(--line);border-top:3px solid var(--c);border-radius:18px;background:color-mix(in srgb,var(--c) 4%,var(--card))}
+.sh-r .mgrp:last-child{border:1px solid var(--line);border-top:3px solid var(--c);padding:16px 18px}
+.sh-r .mgh b{font-size:20px}
+.sh-r .rrow{padding:5px 0}
+.sh-r .rrow>small{text-transform:uppercase;letter-spacing:.08em;font-size:10.5px}
+.ptitle{display:none}
+@media print{
+ body *{visibility:hidden}
+ #escalas,#escalas *{visibility:visible}
+ #escalas{position:absolute;left:0;top:0;width:100%;padding:0;background:#fff;color:#13254a}
+ #escalas .sh,#escalas .me,#escalas .bar,#escalas .filters,#escalas .escmeta,#draftbar{display:none!important}
+ #escalas .ptitle{display:block;font:600 26px 'Cormorant Garamond',serif;color:#16305e;margin:0 0 10px;border-bottom:2px solid #c5761a;padding-bottom:6px}
+ .mxw{max-height:none;overflow:visible;box-shadow:none;border:1px solid #ccc;border-radius:0}
+ .mx th,.mx td{position:static!important;padding:4px 6px;font-size:10px;background:#fff!important}
+ .mx thead th .d{font-size:16px}
+ .mini .av{display:none}
+ .mx td.past,.mx th.past{opacity:1}
+ @page{size:A4 landscape;margin:10mm}
+}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -810,6 +843,7 @@ footer .copy{display:flex;justify-content:space-between;gap:8px 20px;flex-wrap:w
 
 <section class="band esc-sec" id="escalas"><div class="wrap reveal">
   <div class="sh"><div><p class="kick">Para quem serve</p><h2>Escalas <em>do mês</em></h2><p class="sub">Quem serve em cada culto. Digite seu nome para ver os seus dias.</p></div><div class="months" id="months" role="group" aria-label="Escolher mês"></div></div>
+  <div class="escmeta" id="escmeta"></div>
   <div id="draftbar"></div>
   <div class="me"><label for="q">Minhas escalas: digite seu nome</label>
     <div class="row"><input id="q" type="search" autocomplete="off" placeholder="Ex.: Giorgia"><button class="chip" type="button" id="remember">Lembrar meu nome</button></div>
@@ -819,6 +853,7 @@ footer .copy{display:flex;justify-content:space-between;gap:8px 20px;flex-wrap:w
     <span class="hint" id="vhint">Deslize as datas e toque em um culto</span>
   </div>
   <div class="filters" id="filters" role="group" aria-label="Filtrar ministério"></div>
+  <div class="ptitle" aria-hidden="true">IEAD Maravilhas · Escala <span id="ptm"></span></div>
   <div id="view"></div>
 </div></section>
 
@@ -1114,13 +1149,15 @@ function pills(v,q){return people(v).map(n=>`<span class="pill ${q&&n.toLowerCas
 let selD=null;
 const firstName=n=>{const t=n.replace(/\(.*?\)/g,'').trim();const m=t.match(/^((?:Pr|Pra|Presb|Dc|Dca|Miss|Ev)\.\s*)?(\S+)/i);return m?(m[1]||'')+m[2]:t};
 function per(n,q,cls){return `<span class="${cls} ${q&&n.toLowerCase().includes(q)?'hit':''}"><span class="av" style="--c:${hue(n)}">${esc(initials(n))}</span><b>${esc(cls==='mini'?firstName(n):n)}</b></span>`}
-function shareTxt(m,d){const c=cultoOf(m,d);let t=`*ESCALA – ${(c?c.titulo:'Culto').toUpperCase()}*\n${longd(d)}${c?' · '+c.hora:''}\nIEAD Maravilhas\n`;rolesOf(m,d).forEach(({e,l})=>{t+=`\n*${e.nome}*\n`;e.colunas.forEach((col,i)=>{t+=`${e.colunas.length>1?col+': ':''}${l.v[i]}\n`});if(l.extra)t+=l.extra+'\n'});return t+'\nDeus abençoe o seu serviço! 🙏'}
+function shareTxt(m,d){const c=cultoOf(m,d);let t=`*ESCALA – ${(c?c.titulo:'Culto').toUpperCase()}*\n${longd(d)}${c?' · '+c.hora:''}\nIEAD Maravilhas\n`;rolesOf(m,d).forEach(({e,l})=>{t+=`\n*${e.nome}*\n`;e.colunas.forEach((col,i)=>{if(l.v[i])t+=`${e.colunas.length>1?col+': ':''}${l.v[i]}\n`});if(l.extra)t+=l.extra+'\n'});return t+'\nDeus abençoe o seu serviço! 🙏'}
 function renderEsc(){
   const m=months().find(x=>x.id===cur);
   $('months').innerHTML=months().map(x=>`<button class="chip" type="button" data-id="${esc(x.id)}" aria-pressed="${x.id===cur}">${esc(x.titulo)}${x.status==='rascunho'?' · rascunho':''}</button>`).join('');
+  {const sm=$('escmeta');if(sm){if(m){const ds=datesOf(m),sp=m.cultos.filter(c=>c.destaque).length,up=m.atualizado?m.atualizado.split('-').reverse().slice(0,2).join('/'):'';sm.innerHTML=`<span><b>${ds.length}</b> ${ds.length>1?'cultos':'culto'}</span>${sp?`<span><b>${sp}</b> ${sp>1?'especiais':'especial'}</span>`:''}${up?`<span>Atualizada em ${esc(up)}</span>`:''}<button type="button" class="prt" id="ePrint">Imprimir a escala</button>`;$('ePrint').onclick=()=>{mode='min';renderEsc();setTimeout(()=>{try{window.print()}catch(e){}},60)}}else sm.innerHTML=''}}
   $('draftbar').innerHTML=m&&m.status==='rascunho'?'<div class="draft">Rascunho aguardando aprovação — ainda não é a escala oficial</div>':'';
   $('vCulto').setAttribute('aria-pressed',mode==='culto');$('vMin').setAttribute('aria-pressed',mode==='min');
   $('vhint').textContent=mode==='culto'?'Deslize as datas e toque em um culto':'Role para o lado para ver todas as datas';
+  {const pt=$('ptm');if(pt)pt.textContent=m?m.titulo:''}
   if(!m){$('view').innerHTML='<p>Nenhuma escala publicada ainda.</p>';return}
   $('filters').innerHTML=['todos',...m.escalas.map(e=>e.id)].map(id=>{const e=m.escalas.find(x=>x.id===id);return `<button class="chip" type="button" data-f="${esc(id)}" aria-pressed="${filt===id}" style="--c:${MC[id]||'var(--navy)'}">${id==='todos'?'Todos os ministérios':ico(id)+esc(short(e))}</button>`}).join('');
   const q=$('q').value.trim().toLowerCase();
@@ -1129,17 +1166,17 @@ function renderEsc(){
   if(!selD||!all.includes(selD))selD=nextD||all[0];
   const ok=e=>filt==='todos'||e.id===filt;
   if(mode==='culto'){
-    const d=selD,c=cultoOf(m,d),dd=dt(d),rs=rolesOf(m,d).filter(x=>ok(x.e)),idx=all.indexOf(d);
+    const d=selD,c=cultoOf(m,d),dd=dt(d),rs=rolesOf(m,d).filter(x=>ok(x.e)&&!(filt==='todos'&&x.e.id==='direcao')),idx=all.indexOf(d);
     const rail=`<div class="rail" id="rail" role="tablist" aria-label="Datas do mês">${all.map(x=>{const cx=cultoOf(m,x),dx=dt(x);return `<button type="button" role="tab" class="rd ${cx&&cx.destaque?'sp':''} ${x===nextD?'nx':''} ${x<today?'past':''}" data-d="${x}" aria-selected="${x===d}"><span class="w">${W[dx.getDay()].slice(0,3).toUpperCase()}</span><b>${pad(dx.getDate())}</b><span class="h">${cx?esc(cx.hora):''}</span></button>`}).join('')}</div>`;
     const gold=c&&c.destaque;
     const sheet=`<div class="sheet" id="sheet"><div class="sh-l ${gold?'gold':''}"><img class="crest2" src="logo.png" alt="">
       <div class="nav2"><button type="button" id="sPrev" aria-label="Culto anterior" ${idx<=0?'disabled style="opacity:.3"':''}>‹</button><button type="button" id="sNext" aria-label="Próximo culto" ${idx>=all.length-1?'disabled style="opacity:.3"':''}>›</button></div>
       <span class="k2">${d===nextD?'PRÓXIMO CULTO':d<today?'CULTO REALIZADO':'ESCALA DO CULTO'}</span>
       <span class="big">${pad(dd.getDate())}</span><span class="wk2">${W[dd.getDay()]} · ${MES[dd.getMonth()]}</span>
-      <h3>${esc(c?c.titulo:'Culto')}</h3><span class="meta">${c?esc(c.hora):''}${c&&c.sub?' · '+esc(c.sub):''}</span>
+      <h3>${esc(c?c.titulo:'Culto')}</h3><span class="meta">${c?esc(c.hora):''}${c&&c.sub?' · '+esc(c.sub):''}</span>${(()=>{const dl=rolesOf(m,d).find(x=>x.e.id==='direcao');return dl?`<dl class="lead2">${dl.e.colunas.map((col,i)=>dl.l.v[i]?`<div><dt>${esc(col==='Pregação'?'Palavra':col)}</dt><dd>${esc(dl.l.v[i])}</dd></div>`:'').join('')}</dl>`:''})()}
       ${d>=today?`<span class="cdown" data-cdd="${d}"></span>`:''}
       <div class="acts"><a class="pri" href="https://wa.me/?text=${encodeURIComponent(shareTxt(m,d))}" target="_blank" rel="noopener">Compartilhar escala no WhatsApp</a>${c?`<a href="${gcal(c)}" target="_blank" rel="noopener">＋ Adicionar à agenda</a>`:''}<button type="button" id="sCopy">Copiar escala</button></div></div>
-      <div class="sh-r">${rs.length?rs.map(({e,l})=>`<div class="mgrp" style="--c:${MC[e.id]||'#16305e'}"><div class="mgh"><i>${ico(e.id)}</i><b>${esc(e.nome)}</b><span>${people(l.v.join(' / ')).length} ${people(l.v.join(' / ')).length>1?'pessoas':'pessoa'}</span></div>${e.colunas.map((col,i)=>`<div class="rrow"><small>${esc(e.colunas.length>1?col:'Equipe')}</small><div class="who2">${people(l.v[i]).map(n=>per(n,q,'per')).join('')}</div></div>`).join('')}${l.extra?`<div class="rrow"><small>Também</small><span class="x">${hlx(l.extra)}</span></div>`:''}</div>`).join(''):'<p class="sub">Nenhuma escala deste ministério neste culto.</p>'}</div></div>`;
+      <div class="sh-r">${rs.length?rs.map(({e,l})=>`<div class="mgrp" style="--c:${MC[e.id]||'#16305e'}"><div class="mgh"><i>${ico(e.id)}</i><b>${esc(e.nome)}</b><span>${people(l.v.join(' / ')).length} ${people(l.v.join(' / ')).length>1?'pessoas':'pessoa'}</span></div>${e.colunas.map((col,i)=>l.v[i]?`<div class="rrow"><small>${esc(e.colunas.length>1?col:'Equipe')}</small><div class="who2">${people(l.v[i]).map(n=>per(n,q,'per')).join('')}</div></div>`:'').join('')}${l.extra?`<div class="rrow"><small>Também</small><span class="x">${hlx(l.extra)}</span></div>`:''}</div>`).join(''):'<p class="sub">Nenhuma escala deste ministério neste culto.</p>'}</div></div>`;
     $('view').innerHTML=rail+sheet;
     const sel=$('rail').querySelector('[aria-selected=true]');if(sel){const r=$('rail');r.scrollLeft=sel.offsetLeft-r.clientWidth/2+sel.clientWidth/2}
     $('sCopy').onclick=()=>copy(shareTxt(m,d));
@@ -1147,7 +1184,7 @@ function renderEsc(){
   }else{
     const es=m.escalas.filter(ok);
     $('view').innerHTML=`<div class="mxw"><table class="mx"><thead><tr><th class="fc">Função</th>${all.map(x=>{const cx=cultoOf(m,x),dx=dt(x);return `<th class="${cx&&cx.destaque?'sp':''} ${x===nextD?'nx':''} ${x<today?'past':''}"><span class="w">${W[dx.getDay()].slice(0,3).toUpperCase()}${cx?' · '+esc(cx.hora):''}</span><span class="d">${pad(dx.getDate())}</span></th>`}).join('')}</tr></thead><tbody>
-      ${es.map(e=>`<tr class="gh" style="--c:${MC[e.id]||'#16305e'}"><td class="fc"><i>${ico(e.id)}</i>${esc(e.nome)}</td>${all.map(()=>'<td></td>').join('')}</tr>`+e.colunas.map((col,i)=>`<tr><td class="fc">${esc(e.colunas.length>1?col:'Equipe')}</td>${all.map(x=>{const l=e.linhas.find(y=>y.data===x);return `<td class="c ${x<today?'past':''} ${x===nextD?'nx':''}">${l&&l.v[i]?people(l.v[i]).map(n=>per(n,q,'mini')).join(''):'<span class="dash">—</span>'}</td>`}).join('')}</tr>`).join('')).join('')}
+      ${es.map(e=>`<tr class="gh" style="--c:${MC[e.id]||'#16305e'}"><td class="fc"><i>${ico(e.id)}</i>${esc(e.nome)}</td>${all.map(()=>'<td></td>').join('')}</tr>`+e.colunas.map((col,i)=>!e.linhas.some(y=>y.v[i])?'':`<tr><td class="fc">${esc(e.colunas.length>1?col:'Equipe')}</td>${all.map(x=>{const l=e.linhas.find(y=>y.data===x);return `<td class="c ${x<today?'past':''} ${x===nextD?'nx':''}">${l&&l.v[i]?people(l.v[i]).map(n=>per(n,q,'mini')).join(''):'<span class="dash">—</span>'}</td>`}).join('')}</tr>`).join('')).join('')}
     </tbody></table></div>`;
   }
   $('remember').textContent=store.get('meuNome')?'Esquecer meu nome':'Lembrar meu nome';
